@@ -4,12 +4,15 @@ import { BrandBrainModal } from './components/BrandBrainModal';
 import { Composer } from './components/Composer';
 import { DeliverableCard } from './components/DeliverableCard';
 import { PipelineProgress } from './components/PipelineProgress';
+import { ResearchWorkspace, RESEARCH_NAV, type ResearchView } from './components/research/ResearchWorkspace';
+import { StrategyWorkspace, STRATEGY_NAV, type StrategyView } from './components/strategy/StrategyWorkspace';
 import { SettingsModal } from './components/SettingsModal';
 import { Sidebar } from './components/Sidebar';
 import { STARTER_PROMPTS } from './data/defaultBrand';
 import {
   CONTENT_TYPE_LABELS,
   FUNNEL_STAGE_LABELS,
+  type AppMode,
   type AppSettings,
   type BrandBrain,
   type ChatMessage,
@@ -46,6 +49,13 @@ function createSessionTitle(topic: string): string {
   return `${cleaned.slice(0, 51)}…`;
 }
 
+const MODE_KEY = 'brandpilot:mode:v1';
+
+function loadMode(): AppMode {
+  const raw = window.localStorage.getItem(MODE_KEY);
+  return raw === 'research' || raw === 'strategy' ? raw : 'create';
+}
+
 export default function App() {
   const initial = useMemo(() => loadLocalState(), []);
 
@@ -63,6 +73,14 @@ export default function App() {
   const [activeSessionId, setActiveSessionId] = useState<string | null>(null);
   const [sidebarCollapsed, setSidebarCollapsed] = useState<boolean>(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState<boolean>(false);
+  const [mode, setMode] = useState<AppMode>(loadMode);
+  const [researchView, setResearchView] = useState<ResearchView>('overview');
+  const [strategyView, setStrategyView] = useState<StrategyView>('venture');
+
+  const handleModeChange = (next: AppMode) => {
+    setMode(next);
+    window.localStorage.setItem(MODE_KEY, next);
+  };
 
   const [promptInput, setPromptInput] = useState<string>('');
   const [contentType, setContentType] = useState<ContentType>('reel');
@@ -444,6 +462,14 @@ export default function App() {
         onDeleteSession={handleDeleteSession}
         onOpenBrandBrain={() => setBrandModalOpen(true)}
         onOpenSettings={() => setSettingsModalOpen(true)}
+        mode={mode}
+        onModeChange={handleModeChange}
+        workspaceNav={mode === 'research' ? RESEARCH_NAV : mode === 'strategy' ? STRATEGY_NAV : undefined}
+        activeWorkspaceNav={mode === 'research' ? researchView : mode === 'strategy' ? strategyView : undefined}
+        onWorkspaceNav={(id) => {
+          if (mode === 'research') setResearchView(id as ResearchView);
+          if (mode === 'strategy') setStrategyView(id as StrategyView);
+        }}
       />
 
       {/* Main Centered Chat Canvas */}
@@ -461,7 +487,10 @@ export default function App() {
             </button>
             <button
               type="button"
-              onClick={handleNewChat}
+              onClick={() => {
+                handleModeChange('create');
+                handleNewChat();
+              }}
               className="flex items-center gap-2.5 whitespace-nowrap shrink-0 cursor-pointer group"
               aria-label="RFE BrandPilot home"
             >
@@ -515,9 +544,13 @@ export default function App() {
           </div>
         </header>
 
-        {/* Scrollable Thread or Calm Empty State */}
+        {/* Scrollable Thread, Research workspace, or Strategy workspace */}
         <main className="flex-1 overflow-y-auto">
-          {!hasThread ? (
+          {mode === 'research' ? (
+            <ResearchWorkspace view={researchView} onViewChange={setResearchView} />
+          ) : mode === 'strategy' ? (
+            <StrategyWorkspace view={strategyView} onViewChange={setStrategyView} />
+          ) : !hasThread ? (
             <div className="mx-auto flex min-h-full max-w-[800px] flex-col items-center justify-center px-5 sm:px-6 pt-6 pb-10">
               {/* RFE Foam Equipment Official Logo Lockup */}
               <div className="mb-6 flex flex-col items-center">
@@ -689,18 +722,20 @@ export default function App() {
           )}
         </main>
 
-        {/* Bottom Gemini-Style Floating Composer */}
-        <Composer
-          value={promptInput}
-          onChange={setPromptInput}
-          contentType={contentType}
-          onContentTypeChange={setContentType}
-          funnelStage={funnelStage}
-          onFunnelStageChange={setFunnelStage}
-          onSubmit={() => executePrompt(promptInput)}
-          disabled={isGenerating}
-          isFollowUp={hasThread}
-        />
+        {/* Bottom Gemini-Style Floating Composer (Create mode only) */}
+        {mode === 'create' && (
+          <Composer
+            value={promptInput}
+            onChange={setPromptInput}
+            contentType={contentType}
+            onContentTypeChange={setContentType}
+            funnelStage={funnelStage}
+            onFunnelStageChange={setFunnelStage}
+            onSubmit={() => executePrompt(promptInput)}
+            disabled={isGenerating}
+            isFollowUp={hasThread}
+          />
+        )}
       </div>
 
       {/* Brand Brain Modal */}

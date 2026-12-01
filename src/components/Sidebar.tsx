@@ -1,28 +1,42 @@
 import React, { useMemo, useState } from 'react';
 import {
+  BarChart3,
   Brain,
+  MessagesSquare,
   PanelLeftClose,
   PanelLeftOpen,
   Plus,
   Search,
   Settings,
   Star,
+  Target,
   Trash2,
   X,
 } from 'lucide-react';
 import {
   CONTENT_TYPE_LABELS,
+  type AppMode,
   type ChatSession,
   type ContentType,
 } from '../schemas/brandPilot';
 
 type HistoryFilter = 'all' | ContentType | 'starred';
 
+export interface WorkspaceNavItem {
+  id: string;
+  label: string;
+}
+
 interface SidebarProps {
   sessions: ChatSession[];
   activeSessionId: string | null;
   collapsed: boolean;
   mobileOpen: boolean;
+  mode: AppMode;
+  onModeChange: (mode: AppMode) => void;
+  workspaceNav?: WorkspaceNavItem[];
+  activeWorkspaceNav?: string;
+  onWorkspaceNav?: (id: string) => void;
   onToggleCollapse: () => void;
   onCloseMobile: () => void;
   onNewChat: () => void;
@@ -41,11 +55,22 @@ const FILTERS: { id: HistoryFilter; label: string }[] = [
   { id: 'starred', label: 'Starred' },
 ];
 
+const MODES: { id: AppMode; label: string; icon: typeof MessagesSquare }[] = [
+  { id: 'create', label: 'Create', icon: MessagesSquare },
+  { id: 'research', label: 'Research', icon: BarChart3 },
+  { id: 'strategy', label: 'Strategy', icon: Target },
+];
+
 export const Sidebar: React.FC<SidebarProps> = ({
   sessions,
   activeSessionId,
   collapsed,
   mobileOpen,
+  mode,
+  onModeChange,
+  workspaceNav = [],
+  activeWorkspaceNav,
+  onWorkspaceNav,
   onToggleCollapse,
   onCloseMobile,
   onNewChat,
@@ -118,25 +143,86 @@ export const Sidebar: React.FC<SidebarProps> = ({
             )}
           </div>
 
-          <button
-            type="button"
-            onClick={() => {
-              onNewChat();
-              if (isMobileDrawer) onCloseMobile();
-            }}
-            aria-label="New Chat"
-            title="New Chat"
-            className={`flex items-center justify-center gap-2.5 rounded-full bg-[#282A2C] hover:bg-[#323538] text-[#E3E3E3] text-sm font-medium transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
-              isExpanded ? 'h-10 px-4 w-full justify-start' : 'h-10 w-10'
-            }`}
-          >
-            <Plus className="h-4 w-4 shrink-0 text-[#E2B74B]" />
-            {isExpanded && <span>New Chat</span>}
-          </button>
+          <nav aria-label="Workspace mode" className={`flex flex-col gap-1 ${isExpanded ? 'w-full' : 'items-center'}`}>
+            {MODES.map(({ id, label, icon: Icon }) => (
+              <button
+                key={id}
+                type="button"
+                onClick={() => {
+                  onModeChange(id);
+                  if (isMobileDrawer) onCloseMobile();
+                }}
+                aria-label={`${label} workspace`}
+                aria-current={mode === id}
+                title={label}
+                className={`flex items-center gap-3 rounded-xl text-sm transition-colors cursor-pointer whitespace-nowrap ${
+                  mode === id
+                    ? 'bg-[#E2B74B]/15 text-[#E2B74B]'
+                    : 'text-[#C4C7C5] hover:bg-white/[0.07] hover:text-white'
+                } ${isExpanded ? 'px-3 py-2 w-full' : 'h-10 w-10 justify-center'}`}
+              >
+                <Icon className="h-4 w-4 shrink-0" />
+                {isExpanded && <span>{label}</span>}
+              </button>
+            ))}
+          </nav>
+
+          {mode === 'create' && (
+            <button
+              type="button"
+              onClick={() => {
+                onNewChat();
+                if (isMobileDrawer) onCloseMobile();
+              }}
+              aria-label="New Chat"
+              title="New Chat"
+              className={`flex items-center justify-center gap-2.5 rounded-full bg-[#282A2C] hover:bg-[#323538] text-[#E3E3E3] text-sm font-medium transition-colors cursor-pointer whitespace-nowrap shrink-0 ${
+                isExpanded ? 'h-10 px-4 w-full justify-start' : 'h-10 w-10'
+              }`}
+            >
+              <Plus className="h-4 w-4 shrink-0 text-[#E2B74B]" />
+              {isExpanded && <span>New Chat</span>}
+            </button>
+          )}
         </div>
 
-        {/* Middle: History search, filter, and list */}
-        {isExpanded ? (
+        {/* Middle: workspace nav (Research/Strategy) or chat history (Create) */}
+        {mode !== 'create' ? (
+          <div className="flex flex-1 flex-col overflow-hidden px-3 pt-1">
+            {isExpanded && (
+              <>
+                <div className="px-1 pb-2 text-[11px] font-medium text-[#8E959C]">
+                  {mode === 'research' ? 'Research workspace' : 'Strategy workspace'}
+                </div>
+                <nav aria-label={`${mode} sections`} className="space-y-0.5">
+                  {workspaceNav.map((item) => (
+                    <button
+                      key={item.id}
+                      type="button"
+                      onClick={() => {
+                        onWorkspaceNav?.(item.id);
+                        if (isMobileDrawer) onCloseMobile();
+                      }}
+                      aria-current={activeWorkspaceNav === item.id}
+                      className={`w-full rounded-xl px-2.5 py-2 text-left text-[13px] transition-colors cursor-pointer ${
+                        activeWorkspaceNav === item.id
+                          ? 'bg-[#282A2C] text-white'
+                          : 'text-[#C4C7C5] hover:bg-white/[0.05] hover:text-white'
+                      }`}
+                    >
+                      {item.label}
+                    </button>
+                  ))}
+                </nav>
+                <p className="mt-4 px-1 text-[11px] leading-relaxed text-[#7A8087]">
+                  {mode === 'research'
+                    ? 'Scores, gaps and findings come from the seeded spray foam dataset. Edits save in this browser.'
+                    : 'Numbers are computed by the deterministic model from your venture inputs, never by the AI.'}
+                </p>
+              </>
+            )}
+          </div>
+        ) : isExpanded ? (
           <div className="flex flex-1 flex-col overflow-hidden px-3 pt-1">
             <div className="relative mb-2.5">
               <Search className="pointer-events-none absolute left-3 top-1/2 h-3.5 w-3.5 -translate-y-1/2 text-[#9AA0A6]" />

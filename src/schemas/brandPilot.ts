@@ -206,6 +206,8 @@ export function parseAndValidateJson<T>(
   return { ok: true, data: result.data };
 }
 
+export type AppMode = 'create' | 'research' | 'strategy';
+
 export const CONTENT_TYPE_LABELS: Record<ContentType, string> = {
   reel: 'Reel Script',
   ad: 'Ad Copy',
