@@ -1,0 +1,436 @@
+{
+  "id": "rfe",
+  "brandId": "primary",
+  "companyName": "RFE Foam Equipment",
+  "legalName": "RFE Foam Equipment (entity to be confirmed)",
+  "isDemo": false,
+  "workingName": false,
+  "businessModel": "equipment_manufacturer",
+  "stage": "pre-launch",
+  "location": "Family-owned shop, United States (location not published on the site)",
+  "founded": "2026 (startup; first full selling year planned 2027)",
+  "category": "Direct-from-shop spray foam equipment, parts and repair",
+  "oneLiner": "Spray foam machines, guns, hose and parts sold direct from a family-owned shop, with the repair bay that keeps them running.",
+  "positioning": "For independent spray foam contractors who are tired of dealer markups and waiting on parts, RFE is the direct-from-shop equipment source: published prices up to 80% below the big brands, machines wet-tested before they ship, and technicians who repair RFE and major-brand rigs.",
+  "serviceRegion": "United States, direct shipment; shop and field service region to be confirmed",
+  "unitLabel": "system",
+  "unitLabelPlural": "systems",
+  "targetSegments": [
+    {
+      "name": "First-rig contractors",
+      "description": "Owner-operators and 2-5 person crews buying a first machine, usually moving over from general insulation or roofing.",
+      "priority": "Primary",
+      "why": "Most price-sensitive and least served by dealer bundles; the $7,500 air machine and $895 gun lower the cost of entry without stripping support."
+    },
+    {
+      "name": "Established contractors adding or replacing a machine",
+      "description": "Crews running 1-4 rigs who need more output, a backup proportioner, or a replacement before the season.",
+      "priority": "Primary",
+      "why": "They can compare specs line by line, so the RH500's 45 lb/min at $18,999 against a $42,370 Reactor 3 H-30 PRO is an easy conversation."
+    },
+    {
+      "name": "Contractors with a down rig",
+      "description": "Owners of Graco, PMC, Carlisle and other machines who need a rebuild, calibration, parts, or emergency dispatch now.",
+      "priority": "Primary",
+      "why": "Service is the fastest route to trust and to cash: the shop repairs major brands, so RFE can win the relationship before it wins the machine sale."
+    },
+    {
+      "name": "Foam suppliers and regional insulation partners",
+      "description": "Chemical suppliers and insulation distributors whose contractor customers ask them which machine to buy.",
+      "priority": "Channel",
+      "why": "They already own the relationship and want a responsive equipment source to recommend without becoming a dealer."
+    }
+  ],
+  "differentiators": [
+    "Published direct pricing: RH500 $18,999 vs Graco Reactor 3 H-30 PRO $42,370; air machine $7,500 vs A-25 $20,970",
+    "Air-purge gun at $895 against Fusion FX $4,150 and Carlisle ST1 $3,800, with no cartridge consumables",
+    "100 ft heated hose at $1,950 vs Graco Xcelerator $9,560; a 300 ft run costs $5,850 instead of $28,680",
+    "Serviceable by design: side-mounted pumps and quick-disconnect side seals, gun rebuild in under 10 minutes",
+    "Stocked wear parts with same-day shipping and model-matching help before the order",
+    "Repair bay services RFE and major-brand rigs, with clear estimates before work starts",
+    "Every machine wet-tested under full thermal load before it leaves the shop"
+  ],
+  "warranty": "Not published on the RFE site. Planning assumption: 1-year limited parts warranty with labor quoted separately, plus paid service plans. Confirm terms before any public claim.",
+  "packages": [
+    {
+      "name": "Air Machine System",
+      "price": 11995,
+      "mix": 0.45,
+      "platform": "RFE Air Machine (25 lb/min, 2,000 PSI, 6 kW heater, 210 ft hose)",
+      "includes": "Air Machine $7,500 + air-purge gun $895 + 100 ft heated hose $1,950. Component sum, no bundle discount claimed.",
+      "target": "First-rig contractors, new builds, rim joists, touch-ups and small commercial jobs"
+    },
+    {
+      "name": "RH500 System",
+      "price": 21844,
+      "mix": 0.45,
+      "platform": "RH500-HYD hydraulic 1:1 (45 lb/min, 3,000 PSI, 310 ft heated hose)",
+      "includes": "RH500 $18,999 + air-purge gun $895 + 100 ft heated hose $1,950. Component sum, no bundle discount claimed.",
+      "target": "Production residential and light commercial crews replacing or adding a machine"
+    },
+    {
+      "name": "Complete Commercial Spray Rig",
+      "price": 54900,
+      "mix": 0.1,
+      "platform": "RH500 or air machine integrated into a customer trailer or box truck",
+      "includes": "ASSUMPTION: machine, gun, 200-300 ft hose, transfer pumps, generator, air dryer and shop setup. RFE lists a Complete Commercial Spray Rig Package but publishes no price; $54,900 is a planning placeholder, not a quote.",
+      "target": "Contractors who want one accountable shop for the whole rig"
+    }
+  ],
+  "priceBand": {
+    "entry": 7500,
+    "mid": 21844,
+    "high": 54900,
+    "currency": "USD",
+    "note": "Entry and mid are published component prices. The high band is an assumption until RFE publishes the complete rig package price."
+  },
+  "attachServices": [
+    { "name": "Additional 100 ft heated hose", "price": 1950, "note": "Published price; 3/8 in, 3,500 PSI" },
+    { "name": "RFE 2:1 pneumatic transfer pump", "price": 1650, "note": "ASSUMPTION: price not published; 6.5 GPM, 304 stainless / PTFE wetted parts" },
+    { "name": "Spare parts and rebuild kit", "price": 650, "note": "ASSUMPTION: side seals, mix chamber, O-rings, pump packing kit" },
+    { "name": "Startup setup and crew orientation", "price": 1500, "note": "ASSUMPTION: half-day shop or video startup; not currently listed as a paid service" },
+    { "name": "Annual preventive maintenance visit", "price": 1200, "note": "ASSUMPTION: hose inspection, filters, pressure safety checks before peak season" }
+  ],
+  "team": [
+    { "role": "Founder / GM", "owns": "Sales, partnerships, P&L, service quality", "status": "Founder" },
+    { "role": "Assembly and test lead", "owns": "Machine assembly, QC, wet-testing, documentation", "status": "Hire month 1" },
+    { "role": "Service technician", "owns": "Repairs, rebuilds, calibration, emergency dispatch", "status": "Hire month 1" },
+    { "role": "Marketing and sales coordinator", "owns": "Comparison content, quotes, lead follow-up, reviews", "status": "Hire month 3" },
+    { "role": "Parts and logistics coordinator", "owns": "Inventory, same-day shipping, model matching", "status": "Hire month 5" },
+    { "role": "Controls and electrical technician", "owns": "Touchscreen controls, heater blocks, wiring harnesses", "status": "Hire month 9" }
+  ],
+  "budget": {
+    "year1Marketing": 90000,
+    "channelMix": [
+      { "channel": "Google Search (high intent)", "share": 0.24, "note": "'spray foam machine price', 'Graco Reactor alternative', 'spray foam gun', 'heated hose'" },
+      { "channel": "Comparison content and SEO", "share": 0.18, "note": "Extend the five live comparison pages; cost and repair guides" },
+      { "channel": "YouTube repair and teardown video", "share": 0.16, "note": "Gun rebuilds, wet-test footage, machine walkarounds" },
+      { "channel": "Trade events and associations", "share": 0.14, "note": "SPFA SprayFoam Show plus state insulation meetings with a working demo" },
+      { "channel": "Referral and supplier partners", "share": 0.1, "note": "Foam suppliers, past service customers, contractor referrals" },
+      { "channel": "Meta and retargeting", "share": 0.1, "note": "Retarget comparison-page visitors and video viewers" },
+      { "channel": "Email and outbound", "share": 0.08, "note": "Regional contractor list built from service and quote records" }
+    ]
+  },
+  "goals": {
+    "year1Units": 36,
+    "year3Units": 150,
+    "northStar": "Machines delivered and spraying within 10 days of order",
+    "conversionAction": "Request a quote with a model selected",
+    "pipelineTarget": 900,
+    "targetCac": 2500,
+    "targetNps": 55
+  },
+  "voiceOfCustomer": {
+    "quotes": [
+      {
+        "quote": "Find a company that sells rigs and foam that has technical support. You're gonna have about 1 solid year of wishing you never bought the rig.",
+        "source": "r/sprayfoam, first-rig buying thread"
+      },
+      {
+        "quote": "A rig sitting idle waiting a week for a mix chamber costs more in lost job revenue than the part itself ever would.",
+        "source": "r/sprayfoam, parts availability thread"
+      },
+      {
+        "quote": "Stay far away... horror stories about the equipment and support. Better to buy a Graco E-20 than a Spray EZ.",
+        "source": "r/sprayfoam, SprayEZ discussion"
+      },
+      {
+        "quote": "If you do not have tech experience in the field then just be ready to have 100k to light on fire.",
+        "source": "r/sprayfoam, startup advice"
+      }
+    ],
+    "painPhrases": [
+      "downtime",
+      "waiting on parts",
+      "dealer markup",
+      "can't hold pressure",
+      "crystallized ISO",
+      "no support after the sale",
+      "lead time",
+      "buy once, cry once"
+    ],
+    "avoidPhrases": [
+      "cheap",
+      "budget rig",
+      "entry-level",
+      "best price",
+      "game changer",
+      "revolutionary"
+    ]
+  },
+  "market": {
+    "usContractors": 14000,
+    "annualPurchaseRate": 0.09,
+    "replacementUnits": 740,
+    "samShare": 0.45,
+    "attachMultiplier": 1.3,
+    "assumptionNote": "Units are equipment system purchases (machine plus gun and hose), not full turnkey rigs. Contractor count and purchase rate are planning assumptions triangulated from directory counts and dealer commentary, not audited market data. SAM assumes direct shipment reaches 45% of US buyers."
+  },
+  "financials": {
+    "unitVolume": [36, 90, 150],
+    "asp": 18300,
+    "grossMargin": 0.36,
+    "attachRevenuePerUnit": 2400,
+    "attachMargin": 0.45,
+    "recurringRevenuePerUnit": 1200,
+    "recurringMargin": 0.5,
+    "fixedOpex": [420000, 600000, 760000],
+    "marketingSpend": [90000, 130000, 170000],
+    "headcount": [4, 7, 10],
+    "workingCapital": 320000,
+    "capex": 180000,
+    "fundingRaise": 1100000,
+    "warrantyReservePct": 0.015,
+    "useOfFunds": [
+      { "name": "Inventory and working capital", "amount": 300000, "note": "Machine components, hose, guns, wear parts and two systems in build" },
+      { "name": "Shop equipment and capex", "amount": 180000, "note": "Wet-test bay, assembly fixtures, service van, tools" },
+      { "name": "Team", "amount": 280000, "note": "Assembly/test lead, service technician, marketing and parts coordination" },
+      { "name": "Launch marketing", "amount": 120000, "note": "Search, comparison content, video, one national show" },
+      { "name": "Warranty and service reserve", "amount": 60000, "note": "Parts warranty and goodwill repairs while terms are finalized" },
+      { "name": "G&A, legal, insurance", "amount": 80000, "note": "Entity, contracts, product liability, e-commerce and tax setup" },
+      { "name": "Contingency", "amount": 80000, "note": "Component delays, rework, slower ramp" }
+    ]
+  },
+  "assumptions": [
+    { "name": "Product prices", "value": "$18,999 RH500 · $7,500 air machine · $895 gun · $1,950 hose", "basis": "Published on the RFE site and comparison pages, retrieved 2026-12-01", "confidence": "High" },
+    { "name": "Blended system ASP", "value": "$18,300", "basis": "45% air systems, 45% RH500 systems, 10% complete rig packages at an assumed $54,900", "confidence": "Low" },
+    { "name": "Equipment gross margin", "value": "36%", "basis": "ASSUMPTION: component cost, assembly labor and test time at 64% of equipment revenue. No supplier cost data yet.", "confidence": "Low" },
+    { "name": "Year 1 systems", "value": "36", "basis": "Three systems a month across direct search, service conversions and supplier referrals", "confidence": "Low" },
+    { "name": "Year 3 systems", "value": "150", "basis": "About 17% of a 900-system direct-purchase SAM", "confidence": "Low" },
+    { "name": "Recurring service and parts", "value": "$1,200 per installed system per year", "basis": "ASSUMPTION: one preventive visit plus wear parts; repair work on other brands is additional and not modeled", "confidence": "Low" },
+    { "name": "Marketing spend", "value": "$90K / $130K / $170K", "basis": "Search- and content-led mix suited to a $18K average order, not a $90K rig sale", "confidence": "Medium" },
+    { "name": "Warranty reserve", "value": "1.5% of revenue", "basis": "ASSUMPTION: 1-year limited parts warranty. Terms are not published and must be confirmed before launch.", "confidence": "Low" },
+    { "name": "Transfer pump and rig package prices", "value": "$1,650 and $54,900", "basis": "ASSUMPTION placeholders. Neither price is published on the RFE site.", "confidence": "Low" }
+  ],
+  "narrative": {
+    "problem": "Independent contractors pay dealer markups on machines, guns and hose, then wait on parts when a rig goes down. The purchase is infrequent but the failure is expensive and urgent, and the buyer usually has no technical backup.",
+    "whyNow": "Distribution is consolidating (IDI acquired Design North Supply and MCC Equipment in 2026) and entry pricing is being pushed down by SprayEZ, while the two biggest measured market gaps are warranty and customer satisfaction. A direct shop with published prices and a real repair bay can take the buyers who feel like a transaction.",
+    "mission": "Give independent contractors a straight way to buy and keep spraying: published prices, stocked parts, and a technician who answers.",
+    "values": [
+      "Publish the price. Machine, gun, hose and repair estimates are visible before anyone commits.",
+      "Fix it before you sell it. Every machine is wet-tested under full thermal load before shipment.",
+      "Service every brand. A down Graco is still a customer worth saving.",
+      "Design for the tailgate. If a seal change needs a full teardown, the design is wrong."
+    ],
+    "pains": [
+      "\"Find a company that sells rigs and foam that has technical support.\" Support is the purchase driver, not a nice-to-have.",
+      "\"A rig sitting idle waiting a week for a mix chamber costs more in lost job revenue than the part itself ever would.\" Parts availability is an economic issue.",
+      "\"Stay far away... horror stories about the equipment and support.\" Low-cost equipment carries a trust penalty RFE has to beat with proof, not adjectives.",
+      "Dealer bundles hide the real price of the machine, the hose and the gun until the quote arrives.",
+      "\"If you do not have tech experience in the field then just be ready to have 100k to light on fire.\" First-time buyers know they are exposed."
+    ],
+    "solutionRows": [
+      { "pain": "Dealer markup and hidden pricing", "response": "Published direct prices on every product and comparison page", "proof": "RH500 $18,999; air machine $7,500; gun $895; hose $1,950 per 100 ft" },
+      { "pain": "Parts take a week", "response": "Stocked side seals, mix chambers, O-rings, pump packings and sensors with same-day shipping", "proof": "Model-matching help before the order ships" },
+      { "pain": "Cheap equipment, no backup", "response": "Family-owned shop with a repair bay for RFE and major brands", "proof": "24-hour bench priority and clear estimates before work starts" },
+      { "pain": "Machine arrives untested", "response": "Wet-test under full thermal load before shipment", "proof": "Test record shipped with the machine" },
+      { "pain": "Repairs need a teardown", "response": "Side-mounted pumps and quick-disconnect side seals", "proof": "Gun rebuild in under 10 minutes on the tailgate" }
+    ],
+    "incumbentGap": "Dealer economics reward machine volume and low-touch distribution. Published direct pricing removes the dealer margin, and a same-day parts promise requires inventory a dealer network does not want to carry. The risk is the reverse: RFE has no dealer demo network, so proof has to come from video, service work and the first customers.",
+    "positioningNote": "RFE is the direct-value alternative to the dealer channel, not another premium rig builder. The comparison pages already make the argument in numbers: same output class, 55-80% lower price, parts and repair from the same shop.",
+    "defensibility": "The moat is operational, not patented: stocked parts, a repair bay that services competitors' machines, and published comparison pages that keep winning high-intent search. Service history on each customer's rig is a switching cost no marketplace listing can copy.",
+    "warrantyNote": "Warranty is the market's largest measured gap (3.0) and RFE publishes no term. Treat the warranty as an open product decision: define parts coverage, labor terms and exclusions, price the reserve, then publish it. Do not advertise a term that is not funded.",
+    "buildProcess": "Machines are assembled and wet-tested in the shop under full thermal load. Each unit ships with a test record, serial-numbered components and a startup checklist. Gun and pump rebuilds follow a documented bench procedure so service time stays predictable.",
+    "roadmap": "Publish warranty terms and rig package pricing in the first quarter; add hose length options and a cold-weather kit in year one; add ratio and temperature logging to the RH500 in year two; offer a certified rebuild and trade-in program in year three.",
+    "facility": "One shop with an assembly area, a wet-test bay, a service bench and a parts cage. The model is assembly, test and service, not fabrication, so capex stays low and the test bay is the quality gate.",
+    "buildModel": "Assemble and test in-house; outsource frames, enclosures, harnesses and trailer integration to local shops. Keep proportioner assembly, controls calibration and the final wet-test inside RFE.",
+    "supplyChain": "Dual-source pumps, heaters, hoses and electronics where possible; hold buffer stock of the wear parts on the same-day list. Quote realistic lead times rather than promising dates the component suppliers cannot meet.",
+    "serviceModel": "Same-day phone triage, 24-48 hour bench turnaround on proportioners, 24-hour gun and pump rebuilds, scheduled preventive maintenance, and emergency dispatch where geography allows. Service other brands first: it pays cash and creates the next machine customer.",
+    "quality": "Wet-test every machine under thermal load, log pressures and temperatures, photograph the test, and record serial numbers. Track warranty and repair issues by component and review them monthly.",
+    "advisors": "Target advisors: a spray foam contractor with 10+ years in the field, a hydraulics/controls technician, and an equipment finance specialist.",
+    "financingPlan": "Seed funding covers inventory, the test bay, the first hires and launch marketing. Add an inventory line once turn rates are proven, and offer third-party equipment financing at checkout for buyers who cannot pay cash.",
+    "risks": [
+      { "risk": "Low-price trust penalty ('cheap equipment, no support')", "likelihood": "High", "impact": "High", "mitigation": "Publish wet-test records, film rebuilds, service other brands, and put the first customers on camera" },
+      { "risk": "No published warranty vs the market's largest gap", "likelihood": "High", "impact": "High", "mitigation": "Finalize and fund warranty terms before launch; do not claim coverage that is not reserved" },
+      { "risk": "Component delays stall shipments", "likelihood": "Medium", "impact": "High", "mitigation": "Dual-source critical parts; buffer the same-day list; quote honest lead times" },
+      { "risk": "Incumbents discount to close the price gap", "likelihood": "Medium", "impact": "Medium", "mitigation": "Sell total cost of machine plus hose plus gun plus downtime, not machine price alone" },
+      { "risk": "Service demand outgrows the bench", "likelihood": "Medium", "impact": "Medium", "mitigation": "Publish turnaround times, schedule preventive work in the off-season, hire the second technician ahead of backlog" },
+      { "risk": "No dealer network limits demos", "likelihood": "High", "impact": "Medium", "mitigation": "Video walkarounds, shipped demo units at shows, supplier referrals, and a stated inspection/return policy" },
+      { "risk": "Unproven reliability over a full spray season", "likelihood": "Medium", "impact": "High", "mitigation": "Track spray hours and failures on the first fleet; publish the results, including the bad ones" },
+      { "risk": "Key-person dependency in assembly and repair", "likelihood": "Medium", "impact": "High", "mitigation": "Document every build and rebuild; cross-train; keep the test procedure written and repeatable" }
+    ],
+    "milestones": [
+      { "quarter": "Q1", "commercial": "First 6 systems sold; 10 paid repair jobs", "operational": "Wet-test bay running; warranty and rig package pricing published", "marketing": "Five comparison pages promoted; search campaigns live" },
+      { "quarter": "Q2", "commercial": "15 cumulative systems; first supplier referral partner", "operational": "Second service bench; parts list at same-day coverage", "marketing": "First customer film; SPFA show with a working demo" },
+      { "quarter": "Q3", "commercial": "26 cumulative systems; service plans attached to 30%", "operational": "Failure log reviewed monthly; hose and cold-weather options", "marketing": "Referral program; 15 reviews; retargeting" },
+      { "quarter": "Q4", "commercial": "36 systems; recurring service revenue visible in the P&L", "operational": "Parts coordinator hired; year-two component contracts", "marketing": "CAC at or below $2,500; year-two plan" },
+      { "quarter": "Year 2", "commercial": "90 systems; other-brand repair becomes a steady line", "operational": "Second technician; documented build and rebuild library", "marketing": "Half of pipeline from referrals, service and organic comparison pages" },
+      { "quarter": "Year 3", "commercial": "150 systems; break-even", "operational": "Certified rebuild and trade-in program", "marketing": "Category reference for direct equipment pricing" }
+    ],
+    "bets": [
+      "Make the price comparison the front door. The five existing comparison pages are the cheapest high-intent acquisition asset RFE owns; extend them and point every ad at them.",
+      "Let service sell the machines. Repairing Graco, PMC and Carlisle rigs puts RFE in front of buyers at the exact moment they are angry at their supplier.",
+      "Prove reliability instead of claiming it. Wet-test records, rebuild videos and published failure data answer the 'cheap equipment' objection better than any brand adjective."
+    ],
+    "priorities90": "Publish warranty terms and the rig package price, instrument quote requests by source, promote the five comparison pages with search, film three rebuilds and one wet-test, and sign two foam-supplier referral partners.",
+    "marketGate": "Large problem, low purchase frequency, urgent failure. Marketing has to be present at the moment of intent (search, comparison pages, supplier referral) and has to turn service interactions into future machine sales. A content calendar without a search and service engine will not carry this business.",
+    "businessLogic": "Equipment sales produce the gross profit; parts, rebuilds and preventive maintenance smooth seasonality and raise lifetime value. Because the average order is roughly a fifth of a turnkey rig, CAC has to stay in the low thousands, which is why comparison content and service-led referrals matter more than broad paid reach.",
+    "currentStage": "Pre-launch startup with real assets already in market: a live direct-sales site, a published equipment catalog, five sourced comparison pages, quote and service request capture, and a repair offering. Missing: published warranty terms, rig package pricing, customer proof, and measured channel economics.",
+    "currentTeam": "Founder-led shop. First hires are assembly/test and service, then marketing and sales coordination, then parts logistics.",
+    "currentMissing": "Warranty terms, transfer pump and rig package prices, customer references, a review profile, and baseline conversion data from the existing quote form.",
+    "capabilities": [
+      { "capability": "Product and price", "score": "4", "why": "Real catalog with published prices and sourced comparisons" },
+      { "capability": "Positioning", "score": "4", "why": "Clear direct-from-shop wedge against dealer markup" },
+      { "capability": "Proof", "score": "1", "why": "No customer stories, spray hours, or reviews yet" },
+      { "capability": "Website and funnel", "score": "3", "why": "Live site with quote and service capture; conversion not yet measured" },
+      { "capability": "Content engine", "score": "3", "why": "Comparison pages exist; repair video library not yet built" },
+      { "capability": "Paid media", "score": "1", "why": "No campaigns or CAC history" },
+      { "capability": "Partner channel", "score": "2", "why": "Supplier referral motion designed, not signed" },
+      { "capability": "Service and retention", "score": "3", "why": "Repair offering and turnaround times published; warranty terms open" }
+    ],
+    "notDoing": "No national dealer build-out, no trade-show booth without pre-booked meetings, no broad awareness video spend, no programmatic SEO at scale, and no discounting below published prices to win a deal.",
+    "channelMechanics": [
+      "Google Search (24%). Exact and phrase match on machine, gun, hose and 'alternative' terms. Send clicks to the relevant comparison page, not the homepage. Target cost per qualified quote under $250.",
+      "Comparison content and SEO (18%). Keep the five comparisons current with dated sources; add cost, hose-length, repair-cost and used-machine inspection guides.",
+      "YouTube (16%). Rebuilds, wet-tests and walkarounds. Every video ends at a model-specific quote link.",
+      "Events (14%). One national show with a running machine and pre-booked meetings; two state association meetings.",
+      "Referral and supplier partners (10%). Foam suppliers and past service customers; referral credit paid on delivery.",
+      "Meta and retargeting (10%). Retarget comparison visitors and video viewers only; no cold interest prospecting in year one.",
+      "Email and outbound (8%). Quote and service records first, then a regional contractor list once the first case studies exist."
+    ],
+    "activationSteps": [
+      "Quote request with a model pre-selected. The comparison page hands the model to the form so the conversation starts on specs, not 'what do you sell'.",
+      "Technician call within one business day. Confirm output, hose length, power, air and the jobs the crew runs.",
+      "Written quote with line items and lead time. Machine, gun, hose, pump, shipping and any setup, each priced separately.",
+      "Payment or financing decision. Third-party equipment financing offered; RFE does not carry the note.",
+      "Wet-test and ship. Test record and serial numbers sent before the machine leaves.",
+      "Startup and first spray. Video or shop session; first spray on a test panel.",
+      "30/60/90 check-ins. Ask about hours sprayed, request a review, and offer the preventive maintenance plan."
+    ],
+    "activationMetrics": "Quote response within one business day, quote-to-order rate, days from order to ship, days from delivery to first spray, review request completion.",
+    "retentionIntro": "An equipment sale is the start of a parts and service relationship. The installed base is the recurring revenue engine and the referral source.",
+    "retentionMoves": [
+      "Preventive maintenance plan. Annual inspection, hose checks, filters and pressure safety checks before peak season.",
+      "Same-day parts list. Publish the stocked wear parts and their prices; notify customers when a kit matches their machine.",
+      "Rebuild reminders. Gun and pump rebuild intervals based on hours sprayed, offered before failure.",
+      "Other-brand service. Keep repairing competitors' machines; it funds the bench and fills the future machine pipeline.",
+      "Owner group. A direct line to the technician plus peer answers on setup and troubleshooting.",
+      "Trade-in and certified rebuild. Give the first customers an upgrade path instead of losing them to the used market."
+    ],
+    "churnPrevention": "A missed preventive visit triggers a call. Any repeat failure on the same component gets a root-cause note and a design or parts change, not another identical repair.",
+    "referralMoves": [
+      "Contractor referral credit paid when the referred machine ships, capped one per order.",
+      "Foam supplier referrals with a co-branded comparison sheet and a named technician contact.",
+      "Service-to-sale credit: part of a major repair bill credited toward a new machine within 90 days.",
+      "Review engine: every 30-day check-in asks for a Google review with a direct link."
+    ],
+    "referralTarget": "One third of year-one pipeline from service, referrals and supplier partners; half by year three.",
+    "pricingPosture": "Hold published prices. The wedge is already 55-80% below comparable list prices, so discounting buys nothing and damages the trust argument. Sell the full cost comparison: machine, hose, gun, consumables and downtime.",
+    "financing": "Third-party equipment financing at quote, with terms and a soft-pull decision. Financing is a conversion tool for first-rig buyers, not a profit center.",
+    "roadmap90": [
+      { "weeks": "Weeks 1-2", "theme": "Unblock", "moves": "Publish warranty terms and rig package pricing; add source tracking to quote and service forms; baseline current traffic and conversion", "owner": "Founder" },
+      { "weeks": "Weeks 3-4", "theme": "Foundation", "moves": "Launch search campaigns to comparison pages; set up call tracking; create the review profile; draft the supplier referral one-pager", "owner": "Founder + marketing" },
+      { "weeks": "Weeks 5-8", "theme": "Proof", "moves": "Film three rebuilds and one wet-test; publish two cost guides; sign two supplier partners; start the failure log", "owner": "Service + marketing" },
+      { "weeks": "Weeks 9-12", "theme": "Compound", "moves": "Deliver and film the first customer machines; launch referral credit; start retargeting; pre-book show meetings", "owner": "Founder + service" }
+    ],
+    "outlook": [
+      { "quarter": "Q1", "units": "6", "milestone": "Warranty and rig pricing published; search live; first paid repairs", "focus": "Foundation and measurement" },
+      { "quarter": "Q2", "units": "9", "milestone": "First customer film; supplier partner signed; show demo", "focus": "Proof and search" },
+      { "quarter": "Q3", "units": "11", "milestone": "Referral credit live; 15 reviews; service plans attached", "focus": "Referral and retention" },
+      { "quarter": "Q4", "units": "10", "milestone": "36 systems; CAC at or below $2,500; year-two plan", "focus": "Compound and measure" }
+    ],
+    "outlookChange": "Once the bench backlog passes a week, hire the next technician before adding ad spend. Scale paid search only while cost per qualified quote stays under $250 and quote-to-order holds.",
+    "ideas": [
+      { "idea": "Comparison page expansion (hose, pump, used machine)", "stage": "Acquisition", "when": "Now", "why": "Highest-intent traffic RFE can win; kill if a page gets impressions but no quote clicks in 90 days" },
+      { "idea": "Wet-test video shipped with every machine", "stage": "Activation", "when": "Now", "why": "Directly answers the reliability objection" },
+      { "idea": "Repair-cost transparency guide", "stage": "Acquisition", "when": "Now", "why": "Captures owners of other brands at the moment of pain" },
+      { "idea": "Service-to-sale repair credit", "stage": "Revenue", "when": "Q2", "why": "Turns a repair bill into a machine order; cap the credit so margin holds" },
+      { "idea": "Gun rebuild video series", "stage": "Acquisition", "when": "Q2", "why": "Proves the under-10-minute claim; evergreen search asset" },
+      { "idea": "Supplier referral kit", "stage": "Acquisition", "when": "Q2", "why": "Lowest CAC; suppliers already field the equipment question" },
+      { "idea": "SPFA demo with a running machine", "stage": "Acquisition", "when": "Q2", "why": "Contractors trust what they see spray; pre-book meetings or skip" },
+      { "idea": "Total cost of ownership calculator", "stage": "Acquisition", "when": "Q3", "why": "Extends the existing gun-cost calculator to machine, hose and downtime" },
+      { "idea": "Preventive maintenance plan", "stage": "Retention", "when": "Q3", "why": "Recurring revenue and fewer emergency calls" },
+      { "idea": "Published reliability log", "stage": "Retention", "when": "Q3", "why": "Risky but differentiating; only publish with real hours behind it" },
+      { "idea": "Regional contractor outbound", "stage": "Acquisition", "when": "Q3", "why": "Only after two case studies exist" },
+      { "idea": "Certified rebuild and trade-in", "stage": "Revenue", "when": "Q4", "why": "Creates an upgrade path and a used-equipment revenue line" }
+    ],
+    "skipped": "Product Hunt and generic startup directories (wrong buyers), TikTok awareness spend, a podcast, affiliate networks, and a national dealer program before the service model is proven.",
+    "leadingIndicators": "Qualified quote requests by source, quote response hours, quote-to-order rate, days to ship, paid repair jobs, same-day parts fill rate, reviews, and hours sprayed on the first fleet.",
+    "openDecisions": [
+      "Warranty terms are unpublished. Decide parts and labor coverage, price the reserve, then publish.",
+      "Transfer pump and complete rig package prices are placeholders. Real prices change the blended ASP and every downstream number.",
+      "Equipment gross margin of 36% is unverified. Replace it with actual component and labor costs from the first builds.",
+      "Quote-to-order rate is unmeasured. If it lands below 15%, the year-one volume target fails; fix qualification and the offer before adding spend.",
+      "Service capacity is finite. If repair work crowds out assembly, the machine target and the service promise conflict.",
+      "Shipping and install geography is undefined. Decide where field service and emergency dispatch are actually offered."
+    ],
+    "personas": [
+      { "persona": "Owner-operator buying a first machine", "cares": "Total cash out, learning curve, not losing jobs", "challenge": "No technical background and a fear of buying the wrong machine", "promise": "A $7,500 air machine, a technician on the phone, and parts that ship today" },
+      { "persona": "Production crew adding a machine", "cares": "Output, hose length, service access", "challenge": "Current machine limits output or is down during a booked job", "promise": "45 lb/min and 310 ft of hose for $18,999, with side-mounted pumps" },
+      { "persona": "Owner of a down Graco or PMC rig", "cares": "Getting spraying again this week", "challenge": "Dealer wait times and no clear repair estimate", "promise": "Bench repair with an estimate before work starts and same-day parts" },
+      { "persona": "Foam supplier rep", "cares": "Customer retention and a safe recommendation", "challenge": "Customers ask which machine to buy and blame the rep when it fails", "promise": "A direct shop with published prices and a real repair bay" }
+    ],
+    "competitiveDirect": "Graco, PMC, Carlisle, SprayEZ, ProPAK/Spray Foam Systems and the regional equipment distributors selling machines and rigs",
+    "competitiveSecondary": "Used machines and rigs, low-pressure kits, and rental or subcontracted spray work",
+    "competitiveIndirect": "Staying with a current dealer relationship because switching feels risky mid-season",
+    "jobsToBeDone": [
+      "Get a crew spraying without tying up a season of cash in equipment",
+      "Keep machines running through the season without waiting on parts",
+      "Know the real price before investing time in a sales process",
+      "Look credible to builders and homeowners when quoting spray foam"
+    ],
+    "useCases": [
+      "First machine for an owner-operator moving over from insulation or roofing",
+      "Second machine to add output or redundancy for a growing crew",
+      "Replacement of an aging proportioner that is costing billable days",
+      "Repair, rebuild or parts for a machine from another brand"
+    ],
+    "whyAlternatives": [
+      "Dealer channels add margin and often hold the parts relationship hostage",
+      "Used machines hide crystallized ISO, worn seals and obsolete components",
+      "Low-pressure kits cannot do production high-pressure work",
+      "Buying direct from a big OEM still leaves the buyer without a local repair bench"
+    ],
+    "costOfProblem": "$3,000-$8,000 per week in lost crew revenue when a rig is down, plus schedule damage and a customer who calls someone else.",
+    "emotionalTension": "Fear of spending the crew's money on the wrong machine, embarrassment in front of the crew, and the suspicion that a low price means no support after the sale.",
+    "differentiationHow": "One shop sells the machine, stocks the parts and does the repair, at published prices.",
+    "differentiationWhy": "The buyer stops paying a dealer margin and stops negotiating between a seller and a service provider.",
+    "differentiationChoose": "Comparable output for far less cash, and someone who will actually fix the machine.",
+    "objections": [
+      { "objection": "\"At that price it must be junk.\"", "response": "Look at the wet-test record, the rebuild video and the component list. Then call the shop with a technical question and judge the answer." },
+      { "objection": "\"Graco has dealers everywhere.\"", "response": "True, and RFE has no dealer network. The trade is a lower price, direct answers and a bench that also repairs your current machine. If you need a local demo, start with a service job." },
+      { "objection": "\"What is the warranty?\"", "response": "Terms are being finalized and will be published. Nothing is promised that is not written and funded." },
+      { "objection": "\"I can buy a used Reactor for less.\"", "response": "You can. Budget for seals, crystallized ISO and no support. RFE will inspect or repair that used machine too." }
+    ],
+    "antiPersona": "Buyers who require a local dealer and financed turnkey package with a national service contract, and crews doing only small low-pressure touch-up work.",
+    "switching": {
+      "push": "A dealer quote that shocks them, or a machine down with no repair date.",
+      "pull": "Published prices, same-day parts and a shop that will service what they already own.",
+      "habit": "The current dealer relationship still works often enough to feel safer than switching.",
+      "anxiety": "A new direct brand may not be around in three years, and there is no local technician."
+    },
+    "describeUs": "\"They picked up the phone, knew the machine, and shipped the part the same day.\" (target positioning; validate with the first customers)",
+    "wordsToUse": "direct from the shop, published price, wet-tested, same-day parts, side seals, rebuild, spray hours",
+    "glossary": [
+      { "term": "Proportioner", "meaning": "The machine that meters, heats and pressurizes the A and B sides" },
+      { "term": "Air purge", "meaning": "Clearing the gun chamber with air instead of solvent or cartridges" },
+      { "term": "Side seals", "meaning": "Wear parts that keep A and B from crossing over inside the gun" },
+      { "term": "Wet-test", "meaning": "Running the machine under thermal load before it ships" },
+      { "term": "System", "meaning": "A machine plus gun and heated hose; the unit used in the financial model" }
+    ],
+    "brandVoice": [
+      { "attribute": "Direct", "means": "Real numbers, short sentences", "doesnt": "Blunt or dismissive", "example": "RH500: $18,999. Wet-tested before it ships." },
+      { "attribute": "Technical", "means": "Names specs, parts and procedures", "doesnt": "Jargon for its own sake", "example": "45 lb/min, 3,000 PSI, 310 ft of heated hose." },
+      { "attribute": "Accountable", "means": "Owns the repair and the estimate", "doesnt": "Promising coverage that is not funded", "example": "Estimate first. Then we turn a wrench." },
+      { "attribute": "Crew-literate", "means": "Understands downtime and tailgate repairs", "doesnt": "Cosplaying as a contractor", "example": "Side seals off in minutes, back spraying today." }
+    ],
+    "toneByContext": [
+      "Support: calm, specific, a name and a time.",
+      "Launch: proof-led, no hype.",
+      "Errors: own it, state the fix and the date.",
+      "Sales: consultative and spec-driven, never pressure.",
+      "Social: shop footage and real numbers."
+    ],
+    "termsWeOwn": "direct from the shop, wet-tested before it ships, same-day parts",
+    "proofMetrics": "Published prices on five comparison pages; 24-hour gun and pump rebuilds; same-day shipping on stocked parts",
+    "proofCustomers": "First cohort of direct machine and repair customers (to be documented)",
+    "testimonial": "No customer testimonial is published yet. Use contractor quotes from the research only as demand evidence, never as RFE endorsements.",
+    "valueThemes": [
+      { "theme": "Price", "proof": "RH500 $18,999 vs Reactor 3 H-30 PRO $42,370; gun $895 vs $4,150" },
+      { "theme": "Uptime", "proof": "Same-day stocked parts and 24-hour rebuild turnaround" },
+      { "theme": "Trust", "proof": "Wet-test under thermal load and clear repair estimates" }
+    ],
+    "demandDrivers": "Spray foam penetration in retrofit and new construction, code-driven insulation upgrades, and a steady flow of new contractors entering the trade. Constraints: equipment financing approval, contractor cash flow, component lead times, and the trust penalty attached to low-priced machines."
+  },
+  "updatedAt": "2026-12-01T00:00:00.000Z"
+}

@@ -1,0 +1,344 @@
+{
+  "id": "ridgeline",
+  "brandId": "demo",
+  "companyName": "Ridgeline Spray Systems",
+  "legalName": "Ridgeline Spray Systems LLC (proposed)",
+  "isDemo": true,
+  "workingName": true,
+  "businessModel": "rig_builder",
+  "stage": "pre-launch",
+  "location": "Greenville, South Carolina",
+  "founded": "2027 (planned)",
+  "category": "Spray foam rig builder with a service guarantee",
+  "oneLiner": "Uptime-first spray foam rigs built on proven Graco and PMC platforms, with the training and parts support that keep crews spraying.",
+  "positioning": "For independent spray foam contractors in the Southeast and Texas buying their first or second rig, Ridgeline is the uptime-first rig builder. We pair proven Graco and PMC platforms with on-site startup training, a stocked parts program, and a 3-year warranty, so a crew never loses a job to a machine that is down.",
+  "serviceRegion": "Southeast US + Texas",
+  "unitLabel": "rig",
+  "unitLabelPlural": "rigs",
+  "targetSegments": [
+    {
+      "name": "First-rig contractors",
+      "description": "Owner-operators and 2-5 person crews buying their first turnkey rig, typically transitioning from general insulation or roofing.",
+      "priority": "Primary",
+      "why": "Highest volume of first-time buyers; most sensitive to support and financing; least loyal to incumbent builders."
+    },
+    {
+      "name": "Established insulation companies adding spray foam",
+      "description": "5-25 person insulation contractors adding spray foam as a service line or replacing an aging rig.",
+      "priority": "Primary",
+      "why": "Larger budgets, clearer ROI, faster decisions once a job is booked; values uptime and training over sticker price."
+    },
+    {
+      "name": "Roofing and coatings contractors",
+      "description": "Contractors adding roofing foam or protective coatings who need higher output and heated hose capability.",
+      "priority": "Secondary",
+      "why": "Higher-spec, higher-margin builds; longer sales cycle and different crew training."
+    },
+    {
+      "name": "Dealer and chemical partners",
+      "description": "Regional insulation distributors and foam suppliers who want a rig partner for their contractor customers.",
+      "priority": "Channel",
+      "why": "Lowest CAC; bundles rig, foam, and training; aligns with how buyers already shop."
+    }
+  ],
+  "differentiators": [
+    "3-year warranty with labor coverage on the proportioner and build (market standard is 1 year limited)",
+    "48-hour parts promise on the 40 most common wear parts, stocked at the factory",
+    "On-site startup training included with every rig, not sold as an add-on",
+    "Published build sheets with line-item pricing and component serial numbers",
+    "Proven Graco and PMC platforms only; no white-label reactors",
+    "Cold-weather package engineered for the Southeast's shoulder season and northern transplants"
+  ],
+  "warranty": "3 years, labor-inclusive on the proportioner and Ridgeline build; 1 year on wear parts; exclusions published in plain English.",
+  "packages": [
+    {
+      "name": "Launch",
+      "price": 69900,
+      "mix": 0.5,
+      "platform": "Graco Reactor E-20 or PMC PH-2",
+      "includes": "16-ft insulated trailer, 200 ft heated hose, Fusion AP or Carlisle ST-1 gun, generator, air dryer, startup training, starter parts kit",
+      "target": "First-rig contractors and residential retrofit crews"
+    },
+    {
+      "name": "Production",
+      "price": 94900,
+      "mix": 0.4,
+      "platform": "Graco Reactor E-30 or PMC PH-40",
+      "includes": "20-ft insulated trailer, 300 ft heated hose, two guns, 60-gal drum warmers, moisture trap, training, expanded parts kit",
+      "target": "Established insulation companies and light commercial work"
+    },
+    {
+      "name": "Fleet",
+      "price": 129900,
+      "mix": 0.1,
+      "platform": "Graco Reactor H-50 or PMC PHX-2",
+      "includes": "24-ft trailer, 400 ft heated hose, two proportioners or high-output single, drum warmers, onboard air, full service kit, crew training for 4",
+      "target": "High-volume commercial and roofing crews"
+    }
+  ],
+  "priceBand": {
+    "entry": 69900,
+    "mid": 94900,
+    "high": 129900,
+    "currency": "USD",
+    "note": "Turnkey, delivered, with training. Market entry band is roughly $30K-$70K; premium rigs run to $140K+."
+  },
+  "attachServices": [
+    {
+      "name": "Startup training (additional crew)",
+      "price": 1500,
+      "note": "First crew included; each additional trainee $1,500"
+    },
+    {
+      "name": "Supplied-air PPE package",
+      "price": 3200,
+      "note": "Two-person respirator, hoses, spare filters"
+    },
+    {
+      "name": "First chemical package",
+      "price": 12000,
+      "note": "Four sets of open- and closed-cell foam, sized to the rig"
+    },
+    {
+      "name": "Ridgeline Care service plan",
+      "price": 2400,
+      "note": "Annual; priority parts, two preventive visits, phone support"
+    }
+  ],
+  "team": [
+    {
+      "role": "Founder / GM",
+      "owns": "Sales, partnerships, P&L",
+      "status": "Founder"
+    },
+    {
+      "role": "Lead rig builder",
+      "owns": "Build quality, assembly, QC",
+      "status": "Hire month 1"
+    },
+    {
+      "role": "Service technician",
+      "owns": "Startup training, warranty, mobile service",
+      "status": "Hire month 2"
+    },
+    {
+      "role": "Sales / estimator",
+      "owns": "Discovery calls, build sheets, quotes",
+      "status": "Hire month 4"
+    },
+    {
+      "role": "Parts and logistics coordinator",
+      "owns": "Inventory, shipping, 48-hour promise",
+      "status": "Hire month 6"
+    }
+  ],
+  "budget": {
+    "year1Marketing": 150000,
+    "channelMix": [
+      {
+        "channel": "Dealer and chemical partner referrals",
+        "share": 0.25,
+        "note": "Partner kits, spiffs, co-branded demos"
+      },
+      {
+        "channel": "Google Search (high-intent)",
+        "share": 0.2,
+        "note": "Rig, proportioner, and 'spray foam rig for sale' terms"
+      },
+      {
+        "channel": "YouTube and product video",
+        "share": 0.18,
+        "note": "Build walkthroughs, teardown, customer stories"
+      },
+      {
+        "channel": "Trade events and associations",
+        "share": 0.15,
+        "note": "SPFA SprayFoam Show, state insulation associations"
+      },
+      {
+        "channel": "Meta and retargeting",
+        "share": 0.1,
+        "note": "Lookalikes, retargeting site visitors and video viewers"
+      },
+      {
+        "channel": "Email and outbound",
+        "share": 0.07,
+        "note": "Regional contractor list, sequential outreach"
+      },
+      {
+        "channel": "Content and SEO",
+        "share": 0.05,
+        "note": "Buying guides, cost calculators, comparison pages"
+      }
+    ]
+  },
+  "goals": {
+    "year1Units": 12,
+    "year3Units": 58,
+    "northStar": "Rigs delivered and spraying within 30 days",
+    "conversionAction": "Book a build-sheet call",
+    "pipelineTarget": 150,
+    "targetCac": 12500,
+    "targetNps": 60
+  },
+  "voiceOfCustomer": {
+    "quotes": [
+      {
+        "quote": "Find a company that sells rigs and foam that has technical support. You're gonna have about 1 solid year of wishing you never bought the rig.",
+        "source": "r/sprayfoam, first-rig buying thread"
+      },
+      {
+        "quote": "Stay far away... horror stories about the equipment and support. Better to buy a Graco E-20 than a Spray EZ.",
+        "source": "r/sprayfoam, SprayEZ discussion"
+      },
+      {
+        "quote": "A rig sitting idle waiting a week for a mix chamber costs more in lost job revenue than the part itself ever would.",
+        "source": "r/sprayfoam, parts availability thread"
+      },
+      {
+        "quote": "If you do not have tech experience in the field then just be ready to have 100k to light on fire.",
+        "source": "r/sprayfoam, startup advice"
+      }
+    ],
+    "painPhrases": [
+      "downtime",
+      "waiting on parts",
+      "can't hold pressure",
+      "crystallized ISO",
+      "no support after the sale",
+      "lead time",
+      "buy once, cry once"
+    ],
+    "avoidPhrases": [
+      "cheap",
+      "budget rig",
+      "entry-level",
+      "best price",
+      "game changer",
+      "revolutionary"
+    ]
+  },
+  "market": {
+    "usContractors": 14000,
+    "annualPurchaseRate": 0.09,
+    "replacementUnits": 740,
+    "samShare": 0.24,
+    "attachMultiplier": 1.25,
+    "assumptionNote": "Contractor count and annual purchase rate are planning assumptions triangulated from industry directory counts and dealer commentary, not audited market data."
+  },
+  "financials": {
+    "unitVolume": [
+      12,
+      32,
+      58
+    ],
+    "asp": 84000,
+    "grossMargin": 0.29,
+    "attachRevenuePerUnit": 6500,
+    "attachMargin": 0.35,
+    "recurringRevenuePerUnit": 4200,
+    "recurringMargin": 0.45,
+    "fixedOpex": [
+      860000,
+      1120000,
+      1280000
+    ],
+    "marketingSpend": [
+      150000,
+      210000,
+      250000
+    ],
+    "headcount": [
+      7,
+      11,
+      15
+    ],
+    "workingCapital": 550000,
+    "capex": 260000,
+    "fundingRaise": 2250000,
+    "warrantyReservePct": 0.025,
+    "useOfFunds": [
+      {
+        "name": "Working capital and inventory",
+        "amount": 550000,
+        "note": "Drum stock, hoses, and two builds in progress"
+      },
+      {
+        "name": "Team",
+        "amount": 620000,
+        "note": "Lead builder, service tech, sales/estimator, parts coordinator"
+      },
+      {
+        "name": "Facility and capex",
+        "amount": 260000,
+        "note": "6,000 sq ft leasehold, two build bays, tools, delivery equipment"
+      },
+      {
+        "name": "Launch marketing",
+        "amount": 200000,
+        "note": "Channel plan in the marketing plan"
+      },
+      {
+        "name": "Warranty and service reserve",
+        "amount": 160000,
+        "note": "3-year labor-inclusive warranty, funded up front"
+      },
+      {
+        "name": "G&A, legal, insurance",
+        "amount": 140000,
+        "note": "Entity, contracts, product liability, DOT compliance"
+      },
+      {
+        "name": "Contingency",
+        "amount": 320000,
+        "note": "Supply delays, build overruns, slower ramp"
+      }
+    ]
+  },
+  "assumptions": [
+    {
+      "name": "Average selling price",
+      "value": "$84,000",
+      "basis": "Blended Launch/Production/Fleet mix after options and discounts",
+      "confidence": "Medium"
+    },
+    {
+      "name": "Gross margin",
+      "value": "29%",
+      "basis": "Build materials and labor at 71% of rig revenue; benchmarked to custom rig builders",
+      "confidence": "Medium"
+    },
+    {
+      "name": "Year 1 units",
+      "value": "12",
+      "basis": "Two build bays, 3-week build cycle, 6-month ramp",
+      "confidence": "Medium"
+    },
+    {
+      "name": "Year 3 units",
+      "value": "58",
+      "basis": "12% of a 480-rig Southeast + Texas SAM",
+      "confidence": "Low-Medium"
+    },
+    {
+      "name": "Marketing spend",
+      "value": "$150K / $210K / $250K",
+      "basis": "~13% of revenue in year 1, declining to 4.5% by year 3",
+      "confidence": "Medium"
+    },
+    {
+      "name": "CAC",
+      "value": "$12.5K year 1 to $4.3K year 3",
+      "basis": "Marketing spend divided by units; excludes founder time",
+      "confidence": "Low"
+    },
+    {
+      "name": "Warranty reserve",
+      "value": "2.5% of revenue",
+      "basis": "3-year labor-inclusive warranty, priced above the 1-year market norm",
+      "confidence": "Low"
+    }
+  ],
+  "narrative": {},
+  "updatedAt": "2026-12-01T00:00:00.000Z"
+}

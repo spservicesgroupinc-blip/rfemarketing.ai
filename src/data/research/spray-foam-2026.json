@@ -1,0 +1,2062 @@
+{
+  "id": "spray-foam-2026",
+  "name": "Spray foam equipment — Dec 2026",
+  "industry": "Spray foam insulation equipment",
+  "asOf": "2026-12-01",
+  "competitors": [
+    {
+      "id": "rfe-foam-equipment",
+      "slug": "rfe-foam-equipment",
+      "name": "RFE Foam Equipment",
+      "category": "equipment_manufacturer",
+      "role": "direct",
+      "isSelf": true,
+      "website": "https://rfefoamequipment.vercel.app",
+      "headquarters": "Family-owned shop, United States (location not published)",
+      "knownFor": "Direct-from-shop spray foam equipment: RH500 hydraulic proportioner, air machine, air-purge gun, 2:1 transfer pump, heated hose, stocked parts and a repair bay that services RFE and major brands.",
+      "keyProducts": [
+        "RH500 Hydraulic Machine ($18,999 — 3,000 PSI, 45 lb/min, 310 ft heated hose)",
+        "RFE Air Machine ($7,500 — 25 lb/min, 2,000 PSI, 210 ft hose)",
+        "RFE Air-Purge Spray Gun ($895 — 3,500 PSI, rebuild under 10 min)",
+        "RFE 2:1 Pneumatic Transfer Pump (6.5 GPM, 304 stainless / PTFE)",
+        "RFE 100 ft Heated Hose ($1,950 — 3/8 in, 3,500 PSI)",
+        "Complete Commercial Spray Rig Package (quoted)",
+        "Parts, rebuilds, proportioner calibration, emergency dispatch"
+      ],
+      "metrics": {
+        "company_size": 2,
+        "years_in_business": 1,
+        "geographic_coverage": 5,
+        "product_range": 5,
+        "price_positioning": 9,
+        "output_rate": 9,
+        "max_pressure_rating": 9,
+        "temperature_control": 7,
+        "portability": 7,
+        "warranty_terms": 5,
+        "dealer_network_size": 3,
+        "training_and_support": 7,
+        "digital_presence": 4,
+        "customer_satisfaction": 5
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "unverified",
+        "product_range": "verified",
+        "price_positioning": "verified",
+        "output_rate": "verified",
+        "max_pressure_rating": "verified",
+        "temperature_control": "verified",
+        "portability": "verified",
+        "warranty_terms": "unverified",
+        "dealer_network_size": "estimated",
+        "training_and_support": "verified",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "unverified"
+      },
+      "swot": {
+        "strengths": [
+          "Published direct pricing 55–80% below comparable Graco/Carlisle list prices",
+          "Serviceable design: side-mounted pumps, gun rebuild under 10 minutes",
+          "Stocked wear parts with same-day shipping and a repair bay for major brands",
+          "Every machine wet-tested under full thermal load before shipment",
+          "Live comparison pages against Graco A-25, Reactor 3 H-30 PRO, Fusion FX, ST1, Xcelerator"
+        ],
+        "weaknesses": [
+          "No published warranty term, reviews, or installed base yet",
+          "Single direct channel; no dealer network for local demos",
+          "Transfer pump and complete rig package prices not published"
+        ],
+        "opportunities": [
+          "Warranty and customer-satisfaction gaps are the market’s two largest unmet needs",
+          "Repair and parts revenue from contractors who already own other brands",
+          "Price-led comparison content captures high-intent search at low cost"
+        ],
+        "threats": [
+          "Incumbents can discount or bundle to neutralize the price wedge",
+          "Low-price equipment carries a category-wide trust penalty on Reddit",
+          "Unproven reliability claims until the first fleet has spray hours"
+        ]
+      },
+      "researchNotes": [
+        "Source: RFE site equipment catalog, comparison pages and service sections, retrieved 2026-12-01.",
+        "Warranty terms, rig package price and transfer pump price are not published; do not quote them as fact."
+      ],
+      "dataSources": [
+        "https://rfefoamequipment.vercel.app/",
+        "https://rfefoamequipment.vercel.app/compare/rh500-vs-graco-reactor-3-h-30-pro",
+        "https://rfefoamequipment.vercel.app/compare/rfe-air-machine-vs-graco-a-25"
+      ],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "2cdf284d-eaa5-4406-840d-faaeb901376b",
+      "slug": "graco-inc",
+      "name": "Graco Inc.",
+      "category": "equipment_manufacturer",
+      "role": "direct",
+      "isSelf": false,
+      "website": "https://www.graco.com",
+      "headquarters": "Minneapolis, Minnesota, USA",
+      "knownFor": "Dominant OEM in high-pressure plural-component spray foam equipment; Reactor proportioners, Fusion spray guns, heated hoses",
+      "keyProducts": [
+        "Reactor 3 E-20",
+        "Reactor 3 E-30",
+        "Reactor 3 H-30",
+        "Reactor 3 H-50",
+        "Reactor 2 E-30",
+        "Reactor 2 H-50",
+        "Fusion AP",
+        "Fusion FX",
+        "Fusion PC",
+        "Fusion MP",
+        "Fusion CS",
+        "Probler P2",
+        "Gusmer GH-2",
+        "Gusmer GH-3",
+        "Gusmer GH-4"
+      ],
+      "metrics": {
+        "company_size": 9,
+        "years_in_business": 10,
+        "geographic_coverage": 10,
+        "product_range": 10,
+        "price_positioning": 4,
+        "output_rate": 9,
+        "max_pressure_rating": 9,
+        "temperature_control": 9,
+        "portability": 6,
+        "warranty_terms": 7,
+        "dealer_network_size": 10,
+        "training_and_support": 9,
+        "digital_presence": 9,
+        "customer_satisfaction": 8
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "Industry-leading brand recognition",
+          "Widest spray foam gun range (Fusion line)",
+          "Complete system communications drum-to-gun",
+          "Strong dealer/distributor network",
+          "Electric and hydraulic drive options",
+          "Ratio monitoring and automatic shutdown"
+        ],
+        "weaknesses": [
+          "Premium/high price point",
+          "Complex systems may require training",
+          "Hydraulic units heavier/less portable"
+        ],
+        "opportunities": [
+          "Growing energy-efficient insulation demand",
+          "Expansion of Reactor 3 electric line",
+          "Online sales channels"
+        ],
+        "threats": [
+          "PMC competition on price",
+          "Low-pressure entrants (Touch 'n Seal)",
+          "Raw material cost increases"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-11-30T21:28:01.804147+00:00"
+    },
+    {
+      "id": "72d4c391-0601-41ab-8168-6f248b732ecf",
+      "slug": "polyurethane-machinery-corporation-pmc",
+      "name": "Polyurethane Machinery Corporation (PMC)",
+      "category": "equipment_manufacturer",
+      "role": "direct",
+      "isSelf": false,
+      "website": "https://www.polymac-usa.com",
+      "headquarters": "New Jersey, USA",
+      "knownFor": "Independent American-made proportioner OEM; PH/PHX/PK/Premier Classic Series; high-pressure X models up to 3,000 psi",
+      "keyProducts": [
+        "PH-2",
+        "PH-25",
+        "PH-40",
+        "PH-55",
+        "PHX-2",
+        "PHX-25",
+        "PHX-40",
+        "PHX-55",
+        "PK-25",
+        "PKX-25",
+        "Premier",
+        "Premier Mach 2",
+        "Premier X",
+        "Premier XV"
+      ],
+      "metrics": {
+        "company_size": 6,
+        "years_in_business": 8,
+        "geographic_coverage": 6,
+        "product_range": 8,
+        "price_positioning": 7,
+        "output_rate": 7,
+        "max_pressure_rating": 8,
+        "temperature_control": 7,
+        "portability": 6,
+        "warranty_terms": 7,
+        "dealer_network_size": 5,
+        "training_and_support": 6,
+        "digital_presence": 5,
+        "customer_satisfaction": 7
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "American-made equipment",
+          "Full spectrum entry-level to high-output",
+          "Touch-screen Premier interface",
+          "High-pressure 3,000 psi X models",
+          "Dual-gun Premier Mach 2"
+        ],
+        "weaknesses": [
+          "Smaller dealer network than Graco",
+          "Less brand recognition nationally",
+          "Smaller digital presence"
+        ],
+        "opportunities": [
+          "Capture price-sensitive buyers",
+          "Grow distributor partnerships",
+          "Expand into Canadian market"
+        ],
+        "threats": [
+          "Graco's dominant market share",
+          "Economic downturn affecting construction"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-11-30T21:28:01.806159+00:00"
+    },
+    {
+      "id": "811913e3-45a2-44cb-9405-2cecda8e0491",
+      "slug": "touch-n-seal-convenience-products",
+      "name": "Touch 'n Seal / Convenience Products",
+      "category": "equipment_manufacturer",
+      "role": "adjacent",
+      "isSelf": false,
+      "website": "https://www.touchnseal.com",
+      "headquarters": "St. Louis, Missouri, USA",
+      "knownFor": "Low-pressure, portable foam dispensing systems; CPDS constant pressure foam dispensing; entry-level alternative to high-pressure rigs",
+      "keyProducts": [
+        "CPDS 1000",
+        "CPDS Series 2",
+        "Touch 'n Seal foam kits",
+        "Applicator guns"
+      ],
+      "metrics": {
+        "company_size": 5,
+        "years_in_business": 7,
+        "geographic_coverage": 5,
+        "product_range": 4,
+        "price_positioning": 9,
+        "output_rate": 3,
+        "max_pressure_rating": 2,
+        "temperature_control": 3,
+        "portability": 9,
+        "warranty_terms": 6,
+        "dealer_network_size": 4,
+        "training_and_support": 5,
+        "digital_presence": 6,
+        "customer_satisfaction": 7
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "Low entry cost",
+          "Portable, no large rig needed",
+          "Ideal for small jobs/touch-ups",
+          "Simple operation"
+        ],
+        "weaknesses": [
+          "Low output vs high-pressure systems",
+          "Limited to small-scale applications",
+          "Not suitable for large commercial/roofing"
+        ],
+        "opportunities": [
+          "Entry-level contractor market",
+          "DIY and small repair segment",
+          "Expanding dealer network"
+        ],
+        "threats": [
+          "Used high-pressure equipment market",
+          "Rental options for high-pressure rigs"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-11-30T21:28:01.820025+00:00"
+    },
+    {
+      "id": "fe056279-4fcb-4510-8968-7f0a6ac5d8e9",
+      "slug": "ncfi-polyurethanes",
+      "name": "NCFI Polyurethanes",
+      "category": "material_supplier",
+      "role": "supplier",
+      "isSelf": false,
+      "website": "https://www.ncfi.com",
+      "headquarters": "Mount Airy, North Carolina, USA",
+      "knownFor": "Major SPF material manufacturer and equipment distributor; authorized Graco and PMC dealer; custom rigs/trailers; 14 US distribution warehouses",
+      "keyProducts": [
+        "InsulStar",
+        "InsulBloc",
+        "Custom polyurethane rigs",
+        "Injection equipment"
+      ],
+      "metrics": {
+        "company_size": 8,
+        "years_in_business": 10,
+        "geographic_coverage": 9,
+        "product_range": 7,
+        "price_positioning": 6,
+        "output_rate": 5,
+        "max_pressure_rating": 5,
+        "temperature_control": 5,
+        "portability": 5,
+        "warranty_terms": 7,
+        "dealer_network_size": 9,
+        "training_and_support": 9,
+        "digital_presence": 7,
+        "customer_satisfaction": 8
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "55+ years in SPF industry",
+          "Large dealer/warehouse network (14 warehouses)",
+          "Authorized Graco and PMC distributor",
+          "Custom rig/trailer engineering",
+          "On-site training and support"
+        ],
+        "weaknesses": [
+          "Primarily a materials company, not equipment OEM",
+          "Equipment revenue secondary to chemicals"
+        ],
+        "opportunities": [
+          "Bundle equipment with chemical systems",
+          "Expand custom rig offerings",
+          "Government energy-efficiency incentives"
+        ],
+        "threats": [
+          "Huntsman Building Solutions consolidation",
+          "Raw material cost volatility"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-11-30T21:28:01.828904+00:00"
+    },
+    {
+      "id": "65143f16-c87c-4259-b533-e5d9de9060e8",
+      "slug": "huntsman-building-solutions-demilec-icynene-lapolla",
+      "name": "Huntsman Building Solutions (Demilec + Icynene-Lapolla)",
+      "category": "material_supplier",
+      "role": "supplier",
+      "isSelf": false,
+      "website": "https://www.huntsmanbuildingsolutions.com",
+      "headquarters": "USA",
+      "knownFor": "World's leading SPF materials supplier (formed 2020); InsulStar, Icynene, Demilec brands; HFO blowing-agent technology; equipment and parts support",
+      "keyProducts": [
+        "InsulStar",
+        "Icynene Classic",
+        "Demilec Heatlok",
+        "Foam-LOK",
+        "HFO blowing-agent formulations"
+      ],
+      "metrics": {
+        "company_size": 9,
+        "years_in_business": 9,
+        "geographic_coverage": 9,
+        "product_range": 8,
+        "price_positioning": 6,
+        "output_rate": 5,
+        "max_pressure_rating": 5,
+        "temperature_control": 5,
+        "portability": 5,
+        "warranty_terms": 7,
+        "dealer_network_size": 8,
+        "training_and_support": 8,
+        "digital_presence": 7,
+        "customer_satisfaction": 7
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "Dominant SPF materials supplier globally",
+          "Strong contractor network",
+          "HFO/low-GWP blowing agent technology",
+          "Scale and R&D resources"
+        ],
+        "weaknesses": [
+          "Materials-focused, not equipment OEM",
+          "Integration complexity from acquisitions"
+        ],
+        "opportunities": [
+          "Cross-sell equipment to contractor base",
+          "Green building/incentives demand",
+          "International expansion"
+        ],
+        "threats": [
+          "Regulatory changes on blowing agents/VOC",
+          "Raw material cost increases",
+          "Competitive material pricing"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-11-30T21:28:01.851315+00:00"
+    },
+    {
+      "id": "ee9622ad-fa96-4f3b-89a5-1dd1c0d65c22",
+      "slug": "sprayworks-equipment-group",
+      "name": "SprayWorks Equipment Group",
+      "category": "equipment_distributor",
+      "role": "direct",
+      "isSelf": false,
+      "website": "https://www.sprayworksequipment.com",
+      "headquarters": "Canton, Ohio, USA",
+      "knownFor": "#1 distributor for PMC equipment; full line of PMC and Graco; training, materials, mobile rigs, parts; serves US, Mexico, Canada",
+      "keyProducts": [
+        "PMC proportioners",
+        "Graco equipment",
+        "Mobile rigs",
+        "Parts and accessories"
+      ],
+      "metrics": {
+        "company_size": 6,
+        "years_in_business": 7,
+        "geographic_coverage": 7,
+        "product_range": 7,
+        "price_positioning": 7,
+        "output_rate": 5,
+        "max_pressure_rating": 5,
+        "temperature_control": 5,
+        "portability": 5,
+        "warranty_terms": 6,
+        "dealer_network_size": 6,
+        "training_and_support": 8,
+        "digital_presence": 7,
+        "customer_satisfaction": 7
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "Top PMC distributor",
+          "Training programs for contractors",
+          "Multi-country coverage (US/Mexico/Canada)",
+          "Parts and service support"
+        ],
+        "weaknesses": [
+          "Distributor, not manufacturer",
+          "Dependent on OEM supply"
+        ],
+        "opportunities": [
+          "Grow private-label rigs",
+          "Expand online sales",
+          "More training centers"
+        ],
+        "threats": [
+          "OEMs selling direct",
+          "Competitor distributors (Spray-Quip, Profoam)"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-11-30T21:28:01.864035+00:00"
+    },
+    {
+      "id": "9ebcfd99-020a-4755-affe-94d9745b8390",
+      "slug": "profoam-corporation",
+      "name": "Profoam Corporation",
+      "category": "equipment_distributor",
+      "role": "direct",
+      "isSelf": false,
+      "website": "https://www.profoam.com",
+      "headquarters": "Rutledge, Georgia, USA",
+      "knownFor": "Leading manufacturer/supplier of foam spray rigs and trailers; authorized PMC distributor; carries Graco, PMC, Carlisle; online store",
+      "keyProducts": [
+        "Foam spray rigs",
+        "Spray trailers",
+        "PMC equipment",
+        "Graco equipment",
+        "Carlisle equipment"
+      ],
+      "metrics": {
+        "company_size": 5,
+        "years_in_business": 6,
+        "geographic_coverage": 6,
+        "product_range": 6,
+        "price_positioning": 7,
+        "output_rate": 4,
+        "max_pressure_rating": 4,
+        "temperature_control": 4,
+        "portability": 5,
+        "warranty_terms": 6,
+        "dealer_network_size": 4,
+        "training_and_support": 5,
+        "digital_presence": 8,
+        "customer_satisfaction": 7
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "Rig/trailer manufacturing expertise",
+          "Online sales channel",
+          "Multiple OEM brands carried",
+          "Nationwide shipping"
+        ],
+        "weaknesses": [
+          "Distributor, not equipment OEM",
+          "Regional manufacturing base"
+        ],
+        "opportunities": [
+          "Grow rig/trailer line",
+          "Expand brand partnerships",
+          "Online marketplace growth"
+        ],
+        "threats": [
+          "OEM direct-to-dealer shifts",
+          "Used rig market competition"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-11-30T21:28:01.880249+00:00"
+    },
+    {
+      "id": "17bab6bf-cc55-436e-9e5a-839cf27b551d",
+      "slug": "spray-quip",
+      "name": "Spray-Quip",
+      "category": "equipment_distributor",
+      "role": "direct",
+      "isSelf": false,
+      "website": "https://www.sprayquip.com",
+      "headquarters": "USA",
+      "knownFor": "Major Graco Reactor distributor; air-driven, electric, and hydraulic proportioners; complete equipment packages",
+      "keyProducts": [
+        "Graco Reactor proportioners",
+        "Complete equipment packages",
+        "Air-driven proportioners",
+        "Electric proportioners",
+        "Hydraulic proportioners"
+      ],
+      "metrics": {
+        "company_size": 5,
+        "years_in_business": 6,
+        "geographic_coverage": 6,
+        "product_range": 5,
+        "price_positioning": 7,
+        "output_rate": 5,
+        "max_pressure_rating": 5,
+        "temperature_control": 5,
+        "portability": 5,
+        "warranty_terms": 6,
+        "dealer_network_size": 5,
+        "training_and_support": 5,
+        "digital_presence": 6,
+        "customer_satisfaction": 7
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "Major Graco Reactor distributor",
+          "Multiple drive types (air/electric/hydraulic)",
+          "Complete equipment packages"
+        ],
+        "weaknesses": [
+          "Heavily Graco-dependent",
+          "Limited brand diversity"
+        ],
+        "opportunities": [
+          "Add non-Graco lines",
+          "Service and parts expansion",
+          "Regional growth"
+        ],
+        "threats": [
+          "Graco channel changes",
+          "Competitor Graco dealers"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-11-30T21:28:01.903550+00:00"
+    },
+    {
+      "id": "88589f28-c671-461e-a456-218c5acdf1a0",
+      "slug": "gusmer-now-part-of-graco",
+      "name": "Gusmer (Now Part of Graco)",
+      "category": "equipment_manufacturer",
+      "role": "adjacent",
+      "isSelf": false,
+      "website": "https://www.graco.com",
+      "headquarters": "USA",
+      "knownFor": "Hydraulic proportioners prized for simplicity, durability, ease of service; GH-2/GH-3/GH-4 models; now marketed under Graco",
+      "keyProducts": [
+        "GH-2",
+        "GH-3",
+        "GH-4",
+        "GX-7",
+        "GX-7A",
+        "GX-8"
+      ],
+      "metrics": {
+        "company_size": 6,
+        "years_in_business": 8,
+        "geographic_coverage": 7,
+        "product_range": 4,
+        "price_positioning": 8,
+        "output_rate": 7,
+        "max_pressure_rating": 7,
+        "temperature_control": 6,
+        "portability": 4,
+        "warranty_terms": 7,
+        "dealer_network_size": 8,
+        "training_and_support": 7,
+        "digital_presence": 4,
+        "customer_satisfaction": 7
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "Simple, durable, serviceable design",
+          "Attractive price point",
+          "Direct-contact pre-heaters",
+          "Graco backing and parts"
+        ],
+        "weaknesses": [
+          "Subsumed under Graco brand",
+          "Hydraulic-only focus",
+          "Less technology-forward"
+        ],
+        "opportunities": [
+          "Position as value alternative within Graco",
+          "Service/rebuild market"
+        ],
+        "threats": [
+          "Graco Reactor electric line cannibalization",
+          "Hydraulic market shrinking"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-11-30T21:28:01.922905+00:00"
+    },
+    {
+      "id": "2236c7c9-2bd1-4142-8642-3674ab2f08e3",
+      "slug": "foam-equipment-consulting-group",
+      "name": "Foam Equipment & Consulting Group",
+      "category": "equipment_distributor",
+      "role": "adjacent",
+      "isSelf": false,
+      "website": "https://www.foamequipment.com",
+      "headquarters": "USA",
+      "knownFor": "Spray foam equipment distribution and industry consulting",
+      "keyProducts": [
+        "Multiple equipment brands",
+        "Consulting services"
+      ],
+      "metrics": {
+        "company_size": 4,
+        "years_in_business": 5,
+        "geographic_coverage": 4,
+        "product_range": 6,
+        "price_positioning": 7,
+        "output_rate": 3,
+        "max_pressure_rating": 3,
+        "temperature_control": 3,
+        "portability": 3,
+        "warranty_terms": 5,
+        "dealer_network_size": 3,
+        "training_and_support": 6,
+        "digital_presence": 4,
+        "customer_satisfaction": 6
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "Consulting expertise",
+          "Multi-brand distribution",
+          "Industry knowledge"
+        ],
+        "weaknesses": [
+          "Smaller scale",
+          "Not an OEM"
+        ],
+        "opportunities": [
+          "Consulting services growth",
+          "Regional distribution"
+        ],
+        "threats": [
+          "OEM direct sales",
+          "Larger distributors"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-11-30T21:28:01.945336+00:00"
+    },
+    {
+      "id": "ff1d0163-77d4-480d-a367-ecba55f07022",
+      "slug": "spray-foam-systems",
+      "name": "Spray Foam Systems",
+      "category": "equipment_manufacturer",
+      "role": "direct",
+      "isSelf": false,
+      "website": "https://www.sprayfoamsystems.com",
+      "headquarters": "USA",
+      "knownFor": "Dedicated spray foam proportioners and equipment manufacturer",
+      "keyProducts": [
+        "Spray foam proportioners"
+      ],
+      "metrics": {
+        "company_size": 3,
+        "years_in_business": 4,
+        "geographic_coverage": 3,
+        "product_range": 3,
+        "price_positioning": 7,
+        "output_rate": 4,
+        "max_pressure_rating": 4,
+        "temperature_control": 4,
+        "portability": 5,
+        "warranty_terms": 5,
+        "dealer_network_size": 2,
+        "training_and_support": 4,
+        "digital_presence": 3,
+        "customer_satisfaction": 6
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "Specialized focus on spray foam",
+          "Dedicated equipment line"
+        ],
+        "weaknesses": [
+          "Smaller scale than Graco/PMC",
+          "Limited dealer network"
+        ],
+        "opportunities": [
+          "Niche product development",
+          "Regional dealer partnerships"
+        ],
+        "threats": [
+          "Large OEM competition",
+          "Market consolidation"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-11-30T21:28:01.967752+00:00"
+    },
+    {
+      "id": "7c73d315-eeb0-4433-9e01-509eca012bcd",
+      "slug": "intech-equipment",
+      "name": "Intech Equipment",
+      "category": "equipment_manufacturer",
+      "role": "direct",
+      "isSelf": false,
+      "website": "https://www.intechequipment.com",
+      "headquarters": "USA",
+      "knownFor": "Spray foam proportioners and heated hoses",
+      "keyProducts": [
+        "Intech proportioners",
+        "Heated hoses"
+      ],
+      "metrics": {
+        "company_size": 3,
+        "years_in_business": 4,
+        "geographic_coverage": 3,
+        "product_range": 3,
+        "price_positioning": 7,
+        "output_rate": 4,
+        "max_pressure_rating": 4,
+        "temperature_control": 5,
+        "portability": 5,
+        "warranty_terms": 5,
+        "dealer_network_size": 2,
+        "training_and_support": 4,
+        "digital_presence": 3,
+        "customer_satisfaction": 6
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "Specialized equipment",
+          "Heated hose focus"
+        ],
+        "weaknesses": [
+          "Smaller scale",
+          "Limited brand recognition"
+        ],
+        "opportunities": [
+          "Product line expansion",
+          "Dealer partnerships"
+        ],
+        "threats": [
+          "Large OEM competition",
+          "Raw material costs"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-11-30T21:28:01.988984+00:00"
+    },
+    {
+      "id": "f77edcbb-8198-40b9-9438-246548ffadf9",
+      "slug": "power-adhesives",
+      "name": "Power Adhesives",
+      "category": "equipment_manufacturer",
+      "role": "adjacent",
+      "isSelf": false,
+      "website": "https://www.poweradhesives.com",
+      "headquarters": "USA",
+      "knownFor": "Spray foam and coating equipment; proportioners",
+      "keyProducts": [
+        "Power Adhesives proportioners"
+      ],
+      "metrics": {
+        "company_size": 3,
+        "years_in_business": 4,
+        "geographic_coverage": 3,
+        "product_range": 3,
+        "price_positioning": 7,
+        "output_rate": 4,
+        "max_pressure_rating": 4,
+        "temperature_control": 4,
+        "portability": 5,
+        "warranty_terms": 5,
+        "dealer_network_size": 2,
+        "training_and_support": 4,
+        "digital_presence": 3,
+        "customer_satisfaction": 6
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "Adhesives and foam equipment",
+          "Specialized focus"
+        ],
+        "weaknesses": [
+          "Smaller scale",
+          "Limited product range"
+        ],
+        "opportunities": [
+          "Cross-sell adhesives and foam",
+          "Regional growth"
+        ],
+        "threats": [
+          "Large OEM competition",
+          "Market consolidation"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-11-30T21:28:02.004628+00:00"
+    },
+    {
+      "id": "6252ba47-0fe3-49a3-b483-7156915688a9",
+      "slug": "associated-equipment-supply",
+      "name": "Associated Equipment & Supply",
+      "category": "equipment_distributor",
+      "role": "direct",
+      "isSelf": false,
+      "website": "https://www.associatedequipment.com",
+      "headquarters": "USA",
+      "knownFor": "Regional spray foam equipment distributor; multiple brands",
+      "keyProducts": [
+        "Multiple equipment brands"
+      ],
+      "metrics": {
+        "company_size": 4,
+        "years_in_business": 5,
+        "geographic_coverage": 3,
+        "product_range": 5,
+        "price_positioning": 7,
+        "output_rate": 3,
+        "max_pressure_rating": 3,
+        "temperature_control": 3,
+        "portability": 3,
+        "warranty_terms": 5,
+        "dealer_network_size": 3,
+        "training_and_support": 5,
+        "digital_presence": 4,
+        "customer_satisfaction": 6
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "Regional presence",
+          "Multi-brand distribution"
+        ],
+        "weaknesses": [
+          "Limited geographic coverage",
+          "Regional focus only"
+        ],
+        "opportunities": [
+          "Expand to neighboring regions",
+          "Add service offerings"
+        ],
+        "threats": [
+          "National distributors",
+          "OEM direct sales"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-11-30T21:28:02.025596+00:00"
+    },
+    {
+      "id": "1381e7e7-e3c4-4634-b938-a19071c5a26e",
+      "slug": "foam-supply-inc",
+      "name": "Foam Supply Inc.",
+      "category": "material_supplier",
+      "role": "supplier",
+      "isSelf": false,
+      "website": "https://www.foamsupply.com",
+      "headquarters": "USA",
+      "knownFor": "Spray foam materials and equipment supplier",
+      "keyProducts": [
+        "Foam Supply spray foam systems"
+      ],
+      "metrics": {
+        "company_size": 4,
+        "years_in_business": 5,
+        "geographic_coverage": 4,
+        "product_range": 5,
+        "price_positioning": 7,
+        "output_rate": 3,
+        "max_pressure_rating": 3,
+        "temperature_control": 3,
+        "portability": 3,
+        "warranty_terms": 5,
+        "dealer_network_size": 3,
+        "training_and_support": 5,
+        "digital_presence": 4,
+        "customer_satisfaction": 6
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "Materials and equipment bundle",
+          "Supplier relationships"
+        ],
+        "weaknesses": [
+          "Regional focus",
+          "Smaller scale"
+        ],
+        "opportunities": [
+          "Regional expansion",
+          "Equipment line growth"
+        ],
+        "threats": [
+          "Large materials suppliers (Huntsman/NCFI)",
+          "Raw material volatility"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-11-30T21:28:02.043450+00:00"
+    },
+    {
+      "id": "cec3c3d5-3791-4330-8900-80ed10211d9b",
+      "slug": "energy-seal-technologies",
+      "name": "Energy Seal Technologies",
+      "category": "material_supplier",
+      "role": "supplier",
+      "isSelf": false,
+      "website": "https://www.energysetech.com",
+      "headquarters": "USA",
+      "knownFor": "Regional spray foam insulation materials supplier",
+      "keyProducts": [
+        "Energy Seal spray foam"
+      ],
+      "metrics": {
+        "company_size": 2,
+        "years_in_business": 3,
+        "geographic_coverage": 2,
+        "product_range": 3,
+        "price_positioning": 7,
+        "output_rate": 2,
+        "max_pressure_rating": 2,
+        "temperature_control": 2,
+        "portability": 2,
+        "warranty_terms": 4,
+        "dealer_network_size": 2,
+        "training_and_support": 4,
+        "digital_presence": 3,
+        "customer_satisfaction": 6
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "Regional materials expertise",
+          "Customer relationships"
+        ],
+        "weaknesses": [
+          "Small scale",
+          "Regional only",
+          "Limited equipment"
+        ],
+        "opportunities": [
+          "Regional growth",
+          "Product extensions"
+        ],
+        "threats": [
+          "Large competitors",
+          "Raw material costs"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-11-30T21:28:02.068870+00:00"
+    },
+    {
+      "id": "3052047e-db0f-424d-b864-3202de78ea38",
+      "slug": "spray-foam-systems-propak",
+      "name": "Spray Foam Systems (ProPAK)",
+      "category": "equipment_distributor",
+      "role": "direct",
+      "isSelf": false,
+      "website": "https://sprayfoamsys.com",
+      "headquarters": "USA",
+      "knownFor": "Nation's #1 spray foam rig builder (since 2007); ProPAK rigs; 10,000+ customers; training center; financing",
+      "keyProducts": [
+        "ProPAK 200G",
+        "ProPAK 300S",
+        "ProPAK 300D",
+        "ProPAK 400D",
+        "ProPAK Portable 200",
+        "ProPAK BXT 300C"
+      ],
+      "metrics": {
+        "company_size": 7,
+        "years_in_business": 7,
+        "geographic_coverage": 8,
+        "product_range": 8,
+        "price_positioning": 6,
+        "output_rate": 6,
+        "max_pressure_rating": 6,
+        "temperature_control": 6,
+        "portability": 6,
+        "warranty_terms": 7,
+        "dealer_network_size": 6,
+        "training_and_support": 9,
+        "digital_presence": 8,
+        "customer_satisfaction": 8
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "Largest rig builder by customer count",
+          "Broad ProPAK lineup ($58K-$140K)",
+          "In-house training center",
+          "Financing partners",
+          "Strong brand trust"
+        ],
+        "weaknesses": [
+          "Premium pricing on higher trims",
+          "US-centric distribution"
+        ],
+        "opportunities": [
+          "Growing rig demand",
+          "Financing-led sales",
+          "Training-as-a-service"
+        ],
+        "threats": [
+          "IDI acquisitions expanding distribution",
+          "SprayEZ price competition",
+          "Used rig market"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-12-01T10:57:20.366281+00:00"
+    },
+    {
+      "id": "08bc75b0-7d16-498f-8d89-021fedf2e6f1",
+      "slug": "sprayez-spray-equipment-and-coatings",
+      "name": "SprayEZ Spray Equipment and Coatings",
+      "category": "equipment_distributor",
+      "role": "direct",
+      "isSelf": false,
+      "website": "https://sprayez.com",
+      "headquarters": "Yulee, Florida, USA",
+      "knownFor": "Low-cost turnkey starter rigs; SprayEZ 3000 machine; also sells Graco/PMC rigs; financing; locations in FL, OK, PA",
+      "keyProducts": [
+        "SprayEZ 3000",
+        "SprayEZ 3000H",
+        "SprayEZ 4500",
+        "PMC PH2 rig",
+        "Graco R3 E-20 rig",
+        "PMC Premier Mach 2 rig"
+      ],
+      "metrics": {
+        "company_size": 6,
+        "years_in_business": 5,
+        "geographic_coverage": 7,
+        "product_range": 8,
+        "price_positioning": 8,
+        "output_rate": 7,
+        "max_pressure_rating": 6,
+        "temperature_control": 6,
+        "portability": 6,
+        "warranty_terms": 6,
+        "dealer_network_size": 5,
+        "training_and_support": 7,
+        "digital_presence": 7,
+        "customer_satisfaction": 6
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "Most affordable turnkey rigs ($35,995+)",
+          "100% financing options",
+          "Multiple locations",
+          "Carries Graco and PMC too"
+        ],
+        "weaknesses": [
+          "Mixed reputation on branded equipment support",
+          "One-year limited warranty",
+          "Some Reddit users report support horror stories"
+        ],
+        "opportunities": [
+          "Entry-level contractor market",
+          "Price-sensitive buyers",
+          "Concrete lifting rigs"
+        ],
+        "threats": [
+          "Trust gap vs Graco/PMC",
+          "Competition from IDI and Profoam",
+          "Quality perception"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-12-01T10:57:20.387017+00:00"
+    },
+    {
+      "id": "6ce22566-41bb-4f2a-99c3-88c8a5a3109e",
+      "slug": "idi-insulation-distributors-inc",
+      "name": "IDI - Insulation Distributors Inc.",
+      "category": "equipment_distributor",
+      "role": "direct",
+      "isSelf": false,
+      "website": "https://www.idi-insulation.com",
+      "headquarters": "Chanhassen, Minnesota, USA",
+      "knownFor": "Six rig platforms ($68K-$117K); national distributor; acquired Design North Supply and MCC Equipment in 2026; financing and on-site startup training",
+      "keyProducts": [
+        "Starter rig",
+        "Pro rig",
+        "Step-Up rig",
+        "Production rig",
+        "Commercial rig",
+        "Pro-Plus rig"
+      ],
+      "metrics": {
+        "company_size": 8,
+        "years_in_business": 8,
+        "geographic_coverage": 9,
+        "product_range": 8,
+        "price_positioning": 6,
+        "output_rate": 6,
+        "max_pressure_rating": 6,
+        "temperature_control": 6,
+        "portability": 6,
+        "warranty_terms": 7,
+        "dealer_network_size": 8,
+        "training_and_support": 8,
+        "digital_presence": 7,
+        "customer_satisfaction": 7
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "National footprint with 2026 acquisitions",
+          "Six defined rig platforms",
+          "On-site startup training included",
+          "Financing on every package"
+        ],
+        "weaknesses": [
+          "Higher entry price ($68K+)",
+          "Corporate/distributor model vs custom builder"
+        ],
+        "opportunities": [
+          "Northwest and Midwest expansion",
+          "Cross-sell materials and equipment",
+          "Training programs"
+        ],
+        "threats": [
+          "SprayEZ price competition",
+          "Profoam and SprayWorks regional strength",
+          "Economic downturn"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-12-01T10:57:20.439196+00:00"
+    },
+    {
+      "id": "5df49587-9a6f-4427-82e7-63ac7fd78e03",
+      "slug": "carlisle-fluid-technologies-binks-intellispray",
+      "name": "Carlisle Fluid Technologies (Binks IntelliSpray)",
+      "category": "equipment_manufacturer",
+      "role": "direct",
+      "isSelf": false,
+      "website": "https://www.carlisleft.com",
+      "headquarters": "USA",
+      "knownFor": "IntelliSpray IS30/IS40 proportioners with daily work reports, fast hose heat, ratio accuracy; praised by contractors as a game changer",
+      "keyProducts": [
+        "IntelliSpray IS30",
+        "IntelliSpray IS40",
+        "Carlisle ST-1 spray gun"
+      ],
+      "metrics": {
+        "company_size": 7,
+        "years_in_business": 9,
+        "geographic_coverage": 7,
+        "product_range": 5,
+        "price_positioning": 6,
+        "output_rate": 8,
+        "max_pressure_rating": 8,
+        "temperature_control": 8,
+        "portability": 5,
+        "warranty_terms": 7,
+        "dealer_network_size": 5,
+        "training_and_support": 6,
+        "digital_presence": 6,
+        "customer_satisfaction": 7
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "Daily work-report data logging",
+          "Fast hose heat (<15 min)",
+          "Accurate mix ratios",
+          "Strong contractor testimonials"
+        ],
+        "weaknesses": [
+          "Smaller installed base than Graco/PMC",
+          "Fewer service locations",
+          "Higher familiarity barrier"
+        ],
+        "opportunities": [
+          "Data/documentation differentiator",
+          "Roofing and coatings expansion"
+        ],
+        "threats": [
+          "Graco Reactor 3 feature parity",
+          "PMC price competition"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-12-01T10:57:20.491040+00:00"
+    },
+    {
+      "id": "f73d0ccc-be7d-4070-92dc-2b9a8fa7af3e",
+      "slug": "paratus-supply",
+      "name": "Paratus Supply",
+      "category": "equipment_distributor",
+      "role": "direct",
+      "isSelf": false,
+      "website": "https://paratussupply.com",
+      "headquarters": "USA",
+      "knownFor": "Spray foam rig packages and equipment selection guidance; positively reviewed by new contractors on Reddit",
+      "keyProducts": [
+        "Rig packages",
+        "Equipment bundles"
+      ],
+      "metrics": {
+        "company_size": 4,
+        "years_in_business": 5,
+        "geographic_coverage": 5,
+        "product_range": 6,
+        "price_positioning": 7,
+        "output_rate": 4,
+        "max_pressure_rating": 4,
+        "temperature_control": 4,
+        "portability": 4,
+        "warranty_terms": 6,
+        "dealer_network_size": 3,
+        "training_and_support": 6,
+        "digital_presence": 6,
+        "customer_satisfaction": 7
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "Positive Reddit word-of-mouth",
+          "Guidance-oriented sales",
+          "Rig packages"
+        ],
+        "weaknesses": [
+          "Smaller scale",
+          "Limited geographic coverage"
+        ],
+        "opportunities": [
+          "Word-of-mouth growth",
+          "Regional expansion"
+        ],
+        "threats": [
+          "Larger distributors",
+          "Price competition"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-12-01T10:57:20.532122+00:00"
+    },
+    {
+      "id": "98ab5c43-0347-467b-aa96-0dcba2746f2c",
+      "slug": "akurate-dynamics",
+      "name": "Akurate Dynamics",
+      "category": "equipment_manufacturer",
+      "role": "direct",
+      "isSelf": false,
+      "website": "https://www.akuratedynamics.com",
+      "headquarters": "Houston, Texas, USA",
+      "knownFor": "Spray foam proportioners and plural-component equipment",
+      "keyProducts": [
+        "Proportioners",
+        "Plural-component systems"
+      ],
+      "metrics": {
+        "company_size": 4,
+        "years_in_business": 5,
+        "geographic_coverage": 4,
+        "product_range": 5,
+        "price_positioning": 5,
+        "output_rate": 6,
+        "max_pressure_rating": 7,
+        "temperature_control": 7,
+        "portability": 5,
+        "warranty_terms": 6,
+        "dealer_network_size": 3,
+        "training_and_support": 5,
+        "digital_presence": 6,
+        "customer_satisfaction": 6
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "Specialized plural-component focus",
+          "Houston industrial base"
+        ],
+        "weaknesses": [
+          "Small brand footprint",
+          "Limited dealer network"
+        ],
+        "opportunities": [
+          "Niche industrial applications",
+          "Regional growth"
+        ],
+        "threats": [
+          "Graco/PMC dominance",
+          "Capital intensity"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-12-01T10:57:20.578257+00:00"
+    },
+    {
+      "id": "55df2814-8f81-4440-b350-24acca10595b",
+      "slug": "energy-fox-solutions",
+      "name": "Energy Fox Solutions",
+      "category": "equipment_distributor",
+      "role": "direct",
+      "isSelf": false,
+      "website": "https://energyfoxsolutions.com",
+      "headquarters": "Phoenix, Arizona, USA",
+      "knownFor": "One-stop shop for spray foam material, equipment, parts, and supplies",
+      "keyProducts": [
+        "Spray foam materials",
+        "Equipment",
+        "Parts and supplies"
+      ],
+      "metrics": {
+        "company_size": 4,
+        "years_in_business": 5,
+        "geographic_coverage": 5,
+        "product_range": 6,
+        "price_positioning": 6,
+        "output_rate": 4,
+        "max_pressure_rating": 4,
+        "temperature_control": 4,
+        "portability": 4,
+        "warranty_terms": 5,
+        "dealer_network_size": 3,
+        "training_and_support": 5,
+        "digital_presence": 5,
+        "customer_satisfaction": 6
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "One-stop material + equipment",
+          "Southwest regional presence"
+        ],
+        "weaknesses": [
+          "Regional focus",
+          "Small scale vs national distributors"
+        ],
+        "opportunities": [
+          "Southwest construction growth",
+          "Materials bundling"
+        ],
+        "threats": [
+          "National distributors",
+          "Raw material volatility"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-12-01T10:57:20.619092+00:00"
+    },
+    {
+      "id": "ce050fe7-ca79-452b-a4c1-4fb299c39c96",
+      "slug": "spray-foam-solutions-usa",
+      "name": "Spray Foam Solutions USA",
+      "category": "equipment_distributor",
+      "role": "direct",
+      "isSelf": false,
+      "website": "https://www.sprayfoamsolutionsusa.com",
+      "headquarters": "USA",
+      "knownFor": "Custom in-house manufactured mobile spray foam rigs and trailers; on-site training; free manufacturer courses",
+      "keyProducts": [
+        "Pneumatic rigs",
+        "Electric rigs",
+        "Hydraulic rigs"
+      ],
+      "metrics": {
+        "company_size": 3,
+        "years_in_business": 4,
+        "geographic_coverage": 4,
+        "product_range": 5,
+        "price_positioning": 7,
+        "output_rate": 5,
+        "max_pressure_rating": 5,
+        "temperature_control": 5,
+        "portability": 5,
+        "warranty_terms": 5,
+        "dealer_network_size": 2,
+        "training_and_support": 6,
+        "digital_presence": 4,
+        "customer_satisfaction": 6
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "In-house manufacturing cost savings",
+          "Custom rig builds",
+          "On-site training included"
+        ],
+        "weaknesses": [
+          "Smaller brand",
+          "Limited national service network"
+        ],
+        "opportunities": [
+          "Custom rig niche",
+          "Entry-level pneumatic rigs"
+        ],
+        "threats": [
+          "Established rig builders",
+          "Used rig market"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-12-01T10:57:20.664511+00:00"
+    },
+    {
+      "id": "b20e51fe-ba5d-4276-a66e-dfd6d648a98e",
+      "slug": "patriot-distribution-coatings",
+      "name": "Patriot Distribution & Coatings",
+      "category": "equipment_distributor",
+      "role": "direct",
+      "isSelf": false,
+      "website": "https://patriotdistribution.com",
+      "headquarters": "New Castle, Delaware, USA",
+      "knownFor": "Custom spray foam rigs built to order; coatings distribution",
+      "keyProducts": [
+        "Custom spray foam rigs",
+        "Coatings"
+      ],
+      "metrics": {
+        "company_size": 3,
+        "years_in_business": 4,
+        "geographic_coverage": 3,
+        "product_range": 5,
+        "price_positioning": 6,
+        "output_rate": 5,
+        "max_pressure_rating": 5,
+        "temperature_control": 5,
+        "portability": 5,
+        "warranty_terms": 5,
+        "dealer_network_size": 2,
+        "training_and_support": 4,
+        "digital_presence": 3,
+        "customer_satisfaction": 5
+      },
+      "metricConfidence": {
+        "company_size": "estimated",
+        "years_in_business": "estimated",
+        "geographic_coverage": "estimated",
+        "product_range": "estimated",
+        "price_positioning": "estimated",
+        "output_rate": "estimated",
+        "max_pressure_rating": "estimated",
+        "temperature_control": "estimated",
+        "portability": "estimated",
+        "warranty_terms": "estimated",
+        "dealer_network_size": "estimated",
+        "training_and_support": "estimated",
+        "digital_presence": "estimated",
+        "customer_satisfaction": "estimated"
+      },
+      "swot": {
+        "strengths": [
+          "Custom rig capability",
+          "Coatings crossover"
+        ],
+        "weaknesses": [
+          "Small scale",
+          "Northeast regional focus"
+        ],
+        "opportunities": [
+          "Custom builds",
+          "Coatings market"
+        ],
+        "threats": [
+          "Larger rig builders",
+          "Price competition"
+        ]
+      },
+      "researchNotes": [],
+      "dataSources": [],
+      "asOf": "2026-12-01",
+      "updatedAt": "2026-12-01T10:57:20.703375+00:00"
+    }
+  ],
+  "findings": [
+    {
+      "id": "carlisle-fluid-technologies-binks-intellispray-20261201_105801_review",
+      "competitor": "Carlisle Fluid Technologies (Binks IntelliSpray)",
+      "type": "review",
+      "content": "Contractor testimonial: Carlisle IS40 'has been a game changer. It heats up the hose in less than 15 minutes. Our mix ratios are always on point... provides a daily work report that shows the mix ratios and temperatures... we share with our customers.' Reddit users also praise the Carlisle ST-1 gun.",
+      "sourceUrl": "https://www.sprayfoammagazine.com/foam-news/expanding-into-spf/4035",
+      "sourceTitle": "SprayFoam Magazine - Expanding into SPF",
+      "retrievedAt": "2026-12-01T10:58:01.233288+00:00"
+    },
+    {
+      "id": "graco-inc-20261201_105801_review",
+      "competitor": "Graco Inc.",
+      "type": "review",
+      "content": "E-20 owner in Michigan: 'I love those little guys. They're great and reliable, but you have to adapt how you operate to their limitations. Their heaters are smaller than E30s, so you need to maintain barrel temperatures. I use barrel blankets and a heater in the rig.' Don't use a mix chamber bigger than 4747 with an E-20.",
+      "sourceUrl": "https://www.reddit.com/r/sprayfoam/comments/1fwczw1/any_experience_with_e20/",
+      "sourceTitle": "r/sprayfoam - Any experience with e20",
+      "retrievedAt": "2026-12-01T10:58:01.218402+00:00"
+    },
+    {
+      "id": "idi-insulation-distributors-inc-20261201_105801_review",
+      "competitor": "IDI - Insulation Distributors Inc.",
+      "type": "review",
+      "content": "Mixed: one owner-operator calls his rig 'an overpriced IDI E-20 build' but posts good work. IDI emphasizes on-site startup training, financing, and six rig platforms ($68K-$117K). Acquired Design North Supply and MCC Equipment in 2026.",
+      "sourceUrl": "https://www.reddit.com/r/sprayfoam/comments/1jitu1c/metal_building_we_did_recently/",
+      "sourceTitle": "r/sprayfoam - Metal Building we did recently",
+      "retrievedAt": "2026-12-01T10:58:01.224671+00:00"
+    },
+    {
+      "id": "market-themes-20261201_105801_demand_signal",
+      "competitor": "Market Themes",
+      "type": "demand_signal",
+      "content": "Graco vs PMC is the core platform debate: Graco favored for digital diagnostics, ratio monitoring, and nationwide service network; PMC/Gusmer favored for mechanical simplicity, field serviceability, and often shorter lead times/lower price.",
+      "sourceUrl": "https://www.reddit.com/r/sprayfoam/",
+      "sourceTitle": "r/sprayfoam aggregate themes",
+      "retrievedAt": "2026-12-01T10:58:01.267979+00:00"
+    },
+    {
+      "id": "ncfi-polyurethanes-20261201_105801_supplier",
+      "competitor": "NCFI Polyurethanes",
+      "type": "supplier",
+      "content": "Recommended as a starting contact on r/sprayfoam: 'Start with calling Caliber QA. Then maybe PurSpray (HMFT), Bolair, or Parker Lajoie in Montreal. Ask them for the reputable spray foams and the respective reps. Get certified through Caliber.' NCFI also cited as authorized Graco/PMC distributor with training.",
+      "sourceUrl": "https://www.reddit.com/r/sprayfoam/comments/18j99bi/starting_in_spray_foam/",
+      "sourceTitle": "r/sprayfoam - Starting in spray foam",
+      "retrievedAt": "2026-12-01T10:58:01.235961+00:00"
+    },
+    {
+      "id": "paratus-supply-20261201_105801_review",
+      "competitor": "Paratus Supply",
+      "type": "review",
+      "content": "Positive: 'I got a rig from Paratus that's working out really well. We've been buying foam from Huntsman and they've got great support. That starts with a lot of training as soon as we got the rig and the foam back to our shop.'",
+      "sourceUrl": "https://www.reddit.com/r/sprayfoam/comments/1c5hoc9/huntsman_or_genyk/",
+      "sourceTitle": "r/sprayfoam - Huntsman or Genyk",
+      "retrievedAt": "2026-12-01T10:58:01.227349+00:00"
+    },
+    {
+      "id": "profoam-corporation-20261201_105801_review",
+      "competitor": "Profoam Corporation",
+      "type": "review",
+      "content": "Positive: BAHA (Pueblo, CO) bought three rigs from Profoam with Carlisle IS40/IS30 proportioners. 'Between Profoam and Carlisle's customer service we have been able to continue to expand... The Carlisle proportioner has been a game changer. It heats up the hose in less than 15 minutes. Our mix ratios are always on point. Our yield has improved dramatically.'",
+      "sourceUrl": "https://www.sprayfoammagazine.com/foam-news/expanding-into-spf/4035",
+      "sourceTitle": "SprayFoam Magazine - Expanding into SPF",
+      "retrievedAt": "2026-12-01T10:58:01.222207+00:00"
+    },
+    {
+      "id": "spray-foam-systems-propak-20261201_105801_review",
+      "competitor": "Spray Foam Systems (ProPAK)",
+      "type": "review",
+      "content": "Reddit user asks whether ProPAK quality 'really stands out' vs other rigs; no strong negative feedback found. Company markets itself as nation's #1 rig builder since 2007 with 10,000+ customers, a training center, and financing. ProPAK rigs range ~$58K-$140K.",
+      "sourceUrl": "https://www.reddit.com/r/sprayfoam/comments/1fm509y/spray_foam_rigs/",
+      "sourceTitle": "r/sprayfoam - Spray Foam Rigs",
+      "retrievedAt": "2026-12-01T10:58:01.230929+00:00"
+    },
+    {
+      "id": "sprayez-spray-equipment-and-coatings-20261201_105801_pricing",
+      "competitor": "SprayEZ Spray Equipment and Coatings",
+      "type": "pricing",
+      "content": "SprayEZ rig pricing (2026): SprayEZ 3000 starter $35,995; 3000H hydraulic $53,995; 4500 insulated $64,995; Graco A-25 starter $45,540; Graco R3 E-20 $60,843; PMC PH2 $47,995; PMC PH-40 $74,647; PMC Premier Mach 2 $125,999. 1-year limited warranty.",
+      "sourceUrl": "https://sprayez.com/rigs-parts/",
+      "sourceTitle": "SprayEZ product pages",
+      "retrievedAt": "2026-12-01T10:58:01.212847+00:00"
+    },
+    {
+      "id": "sprayez-spray-equipment-and-coatings-20261201_105801_review",
+      "competitor": "SprayEZ Spray Equipment and Coatings",
+      "type": "review",
+      "content": "Mixed reviews. One user reports the SprayEZ 3000 with Carlisle guns has been 'a beast for over 2 yrs' with only hose-heat connection issues; the same user says SprayEZ was 'by far the most affordable company' and also sells Graco/PMC rigs. Another highly upvoted user says 'Stay far away... horror stories about the equipment and support. Better to buy a Graco E-20 than a Spray EZ.'",
+      "sourceUrl": "https://www.reddit.com/r/sprayfoam/comments/1kkj8s4/thoughts_on_spray_ez_rigs/",
+      "sourceTitle": "r/sprayfoam - Thoughts on Spray Ez rigs?",
+      "retrievedAt": "2026-12-01T10:58:01.180622+00:00"
+    }
+  ],
+  "themes": [
+    {
+      "title": "Graco vs PMC is the core platform debate",
+      "detail": "Graco vs PMC is the core platform debate: Graco favored for digital diagnostics, ratio monitoring, and nationwide service network; PMC/Gusmer favored for mechanical simplicity, field serviceability, and often shorter lead times/lower price.",
+      "sourceUrl": "https://www.reddit.com/r/sprayfoam/"
+    }
+  ],
+  "priceAnchors": [
+    {
+      "label": "RFE Air Machine vs Graco Reactor A-25",
+      "low": 7500,
+      "high": 20970,
+      "note": "Machine only; RFE publishes a $13,470 saving (64%)."
+    },
+    {
+      "label": "RFE RH500 vs Graco Reactor 3 H-30 PRO",
+      "low": 18999,
+      "high": 42370,
+      "note": "RFE publishes a $23,371 saving (55%)."
+    },
+    {
+      "label": "Air-purge gun: RFE vs Fusion FX / Carlisle ST1",
+      "low": 895,
+      "high": 4150,
+      "note": "ST1 kit $3,800; Fusion FX $4,150."
+    },
+    {
+      "label": "100 ft heated hose: RFE vs Graco Xcelerator",
+      "low": 1950,
+      "high": 9560,
+      "note": "300 ft run: $5,850 vs $28,680."
+    },
+    {
+      "label": "Entry turnkey rigs (market)",
+      "low": 35995,
+      "high": 69900,
+      "note": "SprayEZ entry pricing and independent builder band from the research report."
+    }
+  ],
+  "updatedAt": "2026-12-01T00:00:00.000Z"
+}
