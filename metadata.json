@@ -1,0 +1,6 @@
+{
+  "name": "BrandPilot",
+  "description": "Minimalist AI marketing agent for on-brand Instagram Reels scripts, social ad copy, and caption sets backed by a structured Brand Brain and 3-stage generation pipeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
