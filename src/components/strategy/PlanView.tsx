@@ -105,6 +105,11 @@ export const PlanView: React.FC<{
                   {active.markdown}
                 </pre>
               )}
+              {active.skillIds.length > 0 && !editing && (
+                <p className="mt-4 border-t border-white/[0.06] pt-3 text-[11px] text-[#7A8087]">
+                  Skills applied: {active.skillIds.join(', ')} · method guidance only, no market figures
+                </p>
+              )}
             </>
           )}
         </section>

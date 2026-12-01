@@ -3,6 +3,7 @@ import { Sparkles } from 'lucide-react';
 import { buildVentureModel } from '../../services/businessModel';
 import { buildPlanDoc } from '../../services/planRenderer';
 import { loadResearchWorkspace } from '../../services/researchStore';
+import { loadAttachedSkills } from '../../services/skillSelector';
 import {
   loadActiveVentureId,
   loadPlans,
@@ -17,14 +18,16 @@ import { ActionButton, Panel } from '../research/ui';
 import { ModelView } from './ModelView';
 import { PlanView } from './PlanView';
 import { VentureForm } from './VentureForm';
+import { SkillsView } from './SkillsView';
 
-export type StrategyView = 'venture' | 'model' | 'marketing' | 'business';
+export type StrategyView = 'venture' | 'model' | 'marketing' | 'business' | 'skills';
 
 export const STRATEGY_NAV: { id: StrategyView; label: string }[] = [
   { id: 'venture', label: 'Venture profile' },
   { id: 'model', label: 'Financial model' },
   { id: 'marketing', label: 'Marketing plan' },
   { id: 'business', label: 'Business plan' },
+  { id: 'skills', label: 'Skill library' },
 ];
 
 export const StrategyWorkspace: React.FC<{
@@ -51,7 +54,15 @@ export const StrategyWorkspace: React.FC<{
   };
 
   const generate = (kind: 'marketing' | 'business') => {
-    const doc = buildPlanDoc(profile, kind, competitors);
+    const attached = loadAttachedSkills();
+    const base = buildPlanDoc(profile, kind, competitors);
+    const doc: PlanDoc = {
+      ...base,
+      sections: base.sections.map((section) => ({
+        ...section,
+        skillIds: [...new Set([...section.skillIds, ...attached])],
+      })),
+    };
     setPlans(savePlan(doc));
   };
 
@@ -128,6 +139,7 @@ export const StrategyWorkspace: React.FC<{
       )}
 
       {view === 'model' && <ModelView profile={profile} model={model} />}
+      {view === 'skills' && <SkillsView />}
 
       {(view === 'marketing' || view === 'business') &&
         (currentPlan(view) ? (
