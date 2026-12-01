@@ -4,6 +4,7 @@ import {
   buildPlanDoc,
   markdownToHtmlDocument,
   planDocToMarkdown,
+  renderVentureContext,
 } from './planRenderer';
 import { MARKET_COMPETITORS } from '../data/research';
 import { RFE_VENTURE, RIDGELINE_VENTURE } from '../data/ventures';
@@ -52,6 +53,15 @@ test('edited sections survive markdown export and regenerate replaces them', () 
   assert.ok(planDocToMarkdown(edited).includes('Custom founder note.'));
   const regenerated = buildPlanDoc(RFE_VENTURE, 'marketing', MARKET_COMPETITORS);
   assert.ok(!planDocToMarkdown(regenerated).includes('Custom founder note.'));
+});
+
+test('RFE product marketing context uses the venture narrative and research gaps', () => {
+  const context = renderVentureContext(RFE_VENTURE, MARKET_COMPETITORS);
+  assert.ok(context.includes('# Product Marketing Context'));
+  assert.ok(context.includes('RFE Foam Equipment'));
+  assert.ok(context.includes('Warranty terms: gap 3.0'));
+  assert.ok(context.includes('"At that price it must be junk."'));
+  assert.ok(!context.includes('Ridgeline'));
 });
 
 test('HTML export renders headings, tables and print styles', () => {

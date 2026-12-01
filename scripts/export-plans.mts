@@ -5,7 +5,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
-import { buildPlanDoc, markdownToHtmlDocument, planDocToMarkdown } from '../src/services/planRenderer';
+import { buildPlanDoc, markdownToHtmlDocument, planDocToMarkdown, renderVentureContext } from '../src/services/planRenderer';
 import { MARKET_COMPETITORS } from '../src/data/research';
 import { DEFAULT_VENTURES } from '../src/data/ventures';
 
@@ -13,6 +13,9 @@ const outDir = path.resolve(process.argv[2] ?? 'exports');
 fs.mkdirSync(outDir, { recursive: true });
 
 for (const venture of DEFAULT_VENTURES) {
+  const context = renderVentureContext(venture, MARKET_COMPETITORS);
+  fs.writeFileSync(path.join(outDir, `${venture.id}-product-marketing-context.md`), context, 'utf8');
+  console.log(`${venture.id}-product-marketing-context: ${context.length} chars`);
   for (const kind of ['marketing', 'business'] as const) {
     const doc = buildPlanDoc(venture, kind, MARKET_COMPETITORS);
     const markdown = planDocToMarkdown(doc);

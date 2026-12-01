@@ -1,5 +1,6 @@
 import { gapAnalysis, rankCompetitors } from './analysisEngine';
 import { buildVentureModel, type VentureModel } from './businessModel';
+import { skillsForSection } from './skillSelector';
 import {
   CATEGORY_LABELS,
   METRIC_LABELS,
@@ -71,7 +72,7 @@ export function renderMarketingPlan(ctx: Ctx): PlanSection[] {
   const sections: PlanSection[] = [];
 
   const push = (id: string, title: string, body: string[]) =>
-    sections.push({ id, title, markdown: body.join('\n\n'), generatedBy: 'template', skillIds: [], sourceRefs: [], updatedAt: ctx.asOf });
+    sections.push({ id, title, markdown: body.join('\n\n'), generatedBy: 'template', skillIds: skillsForSection(id), sourceRefs: [], updatedAt: ctx.asOf });
 
   push('summary', '1. Executive summary', [
     `## 1. Executive summary`,
@@ -233,7 +234,7 @@ export function renderBusinessPlan(ctx: Ctx): PlanSection[] {
 
   const sections: PlanSection[] = [];
   const push = (id: string, title: string, body: string[]) =>
-    sections.push({ id, title, markdown: body.join('\n\n'), generatedBy: 'template', skillIds: [], sourceRefs: [], updatedAt: ctx.asOf });
+    sections.push({ id, title, markdown: body.join('\n\n'), generatedBy: 'template', skillIds: skillsForSection(id), sourceRefs: [], updatedAt: ctx.asOf });
 
   push('summary', '1. Executive summary', [
     `## 1. Executive summary`,
@@ -380,6 +381,78 @@ export function renderBusinessPlan(ctx: Ctx): PlanSection[] {
 // ---------------------------------------------------------------------------
 // Documents
 // ---------------------------------------------------------------------------
+
+/** Brand Brain-style context document for a venture (`.agents/product-marketing.md`). */
+export function renderVentureContext(profile: VentureProfile, competitors: Competitor[]): string {
+  const n = profile.narrative as Narrative;
+  const ranked = rankCompetitors(competitors.filter((c) => !c.isSelf)).slice(0, 5);
+  const gaps = gapAnalysis(competitors.filter((c) => !c.isSelf));
+  const biggestGaps = Object.entries(gaps.gaps).sort((a, b) => b[1].gap - a[1].gap).slice(0, 3);
+
+  return [
+    '# Product Marketing Context',
+    '',
+    `**Company:** ${profile.companyName}  `,
+    `**Last updated:** ${new Date().toISOString().slice(0, 10)}  `,
+    `**Status:** ${profile.isDemo ? 'Demo profile — not RFE' : 'Real venture, generated from the live RFE site and research workspace'}`,
+    '',
+    '## Product Overview',
+    `**One-liner:** ${profile.oneLiner}`,
+    `**Category:** ${profile.category}`,
+    `**Business model:** ${profile.businessModel.replace(/_/g, ' ')}; ${profile.priceBand.entry.toLocaleString('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 })}–${profile.priceBand.high.toLocaleString('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 })} offer band plus attach and recurring service.`,
+    `**Positioning:** ${profile.positioning}`,
+    '',
+    '## Target Audience',
+    table(['Segment', 'Priority', 'Description', 'Why it matters'], profile.targetSegments.map((s) => [s.name, s.priority, s.description, s.why])),
+    '',
+    '## Problems & Pain Points',
+    `**Core problem:** ${text(n, 'problem', 'High prices and weak after-sale support.')}`,
+    `**What it costs them:** ${text(n, 'costOfProblem', 'Lost crew revenue and schedule damage.')}`,
+    `**Emotional tension:** ${text(n, 'emotionalTension', 'Fear of an expensive mistake and of being abandoned after the sale.')}`,
+    `**Why alternatives fall short:**\n${bullets(list(n, 'whyAlternatives', ['Dealer channels add margin.', 'Used equipment hides damage.']))}`,
+    '',
+    '## Competitive Landscape',
+    `**Direct:** ${text(n, 'competitiveDirect', 'Equipment manufacturers and distributors')}`,
+    bullets(ranked.map((r) => `**${r.competitorName}** (${CATEGORY_LABELS[r.category]}, ${r.score0to100.toFixed(1)}/100)`)),
+    `**Market gaps the research identified:**`,
+    bullets(biggestGaps.map(([metric, gap]) => `${METRIC_LABELS[metric as MetricKey]}: gap ${gap.gap.toFixed(1)} (best: ${gap.bestCompetitor} at ${gap.bestCompetitorValue}/10)`)),
+    '',
+    '## Differentiation',
+    bullets(profile.differentiators),
+    `**How we do it differently:** ${text(n, 'differentiationHow', 'One accountable supplier for product, parts and service.')}`,
+    `**Why customers choose us:** ${text(n, 'differentiationChoose', 'Better value and support that answers.')}`,
+    '',
+    '## Objections',
+    table(['Objection', 'Response'], list(n, 'objections', [] as { objection: string; response: string }[]).map((o) => [o.objection, o.response])),
+    `**Anti-persona:** ${text(n, 'antiPersona', 'Buyers who need a national dealer and service contract.')}`,
+    '',
+    '## Customer Language',
+    ...profile.voiceOfCustomer.quotes.map((q) => `> "${q.quote}" — ${q.source}`),
+    '',
+    `**Words to use:** ${text(n, 'wordsToUse', 'direct, published price, service, parts')}`,
+    `**Words to avoid:** ${profile.voiceOfCustomer.avoidPhrases.join(', ')}`,
+    '',
+    '## Brand Voice',
+    table(
+      ['Attribute', 'Means', "Doesn't mean", 'Example line'],
+      list(n, 'brandVoice', [] as { attribute: string; means: string; doesnt: string; example: string }[]).map((v) => [v.attribute, v.means, v.doesnt, v.example])
+    ),
+    `**Terms we own:** ${text(n, 'termsWeOwn', 'direct, tested, stocked parts')}`,
+    '',
+    '## Proof Points',
+    `**Metrics:** ${text(n, 'proofMetrics', 'Published prices and service turnaround times')}`,
+    `**Customers:** ${text(n, 'proofCustomers', 'First customer cohort to be documented')}`,
+    `**Testimonials:** ${text(n, 'testimonial', 'None published yet')}`,
+    table(['Theme', 'Proof'], list(n, 'valueThemes', [] as { theme: string; proof: string }[]).map((v) => [v.theme, v.proof])),
+    '',
+    '## Goals',
+    `**Business goal:** ${profile.goals.year1Units} ${profile.unitLabelPlural} in year one, ${profile.goals.year3Units} by year three.`,
+    `**North star:** ${profile.goals.northStar}`,
+    `**Conversion action:** ${profile.goals.conversionAction}`,
+    `**Targets:** ${num(profile.goals.pipelineTarget)} leads, CAC under ${money(profile.goals.targetCac)}, NPS ${profile.goals.targetNps}.`,
+    '',
+  ].join('\n');
+}
 
 export function buildPlanDoc(
   profile: VentureProfile,
