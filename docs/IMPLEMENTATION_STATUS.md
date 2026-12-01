@@ -57,6 +57,9 @@ geography.
 
 ## Not built yet (next slices, in priority order)
 
+**See `FINISHING_PLAN.md` for the full resume guide, acceptance criteria and
+RFE business inputs to collect.** Summary:
+
 1. **Brand Brain sync** — push venture positioning, objections and customer
    language into `BrandBrainSchema` (optional fields) so Create uses strategy.
 2. **Strategy → campaign brief** — "Create campaign from this section" in
